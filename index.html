@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>GARGHIROVERSE 2.0 · TE SE UN GARGHIR</title>
+    <meta name="theme-color" content="#2836FF" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Garghiroverse" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <!-- Offline / file:// alert -->
+    <div id="offline-banner" class="banner-warn hidden">
+      ⚠️ Stai aprendo il file direttamente (file://) o manca un JSON. Per tutte le 48 domande 18+ e le modifiche live usa <strong>VS Code Live Server</strong> oppure <code>python -m http.server 8000</code> nella cartella del progetto.
+    </div>
+
+    <!-- Header -->
+    <header class="topbar">
+      <button id="btn-home" class="brand-btn" type="button">
+        <span class="brand-badge-icon" aria-hidden="true">🍕</span>
+        <span>
+          <span class="brand-title">GARGHIROVERSE</span>
+          <span class="brand-sub">SHOW MILANESE · 18+</span>
+        </span>
+      </button>
+      <div class="topbar-actions">
+        <button id="btn-theme" class="icon-btn" type="button" title="Cambia Tema">🎪 POP</button>
+        <button id="btn-mute" class="icon-btn" type="button" title="Audio On/Off">🔊</button>
+      </div>
+    </header>
+
+    <!-- ================= VIEW: HOME ARENA ================= -->
+    <main id="view-home" class="view">
+      <section class="hero-card">
+        <div class="hazard-strip" aria-hidden="true"></div>
+        <div class="hero-body">
+          <span class="hero-eyebrow">🎪 LIVE DA MILANO · EDIZIONE CAOS</span>
+          <h1 id="hero-slogan" class="hero-title">TE SE UN <span>GARGHIR</span></h1>
+          <p id="hero-sub" class="hero-sub">
+            Sfide bastarde 18+ tra amici: corna, tradimenti, figure di merda e zero pietà.
+          </p>
+
+          <!-- Live Duo Stage right in the Hero! Tap them! -->
+          <div class="hero-duo-stage">
+            <button id="btn-hero-musta" class="hero-char-btn" type="button" title="Tocca Musta!">
+              <div id="hero-musta-portrait" class="hero-char-frame"></div>
+              <span class="hero-char-tag">🍕 MUSTA</span>
+            </button>
+            <span class="hero-vs">VS</span>
+            <button id="btn-hero-sciura" class="hero-char-btn right" type="button" title="Tocca La Sciura!">
+              <div id="hero-sciura-portrait" class="hero-char-frame"></div>
+              <span class="hero-char-tag">🕶️ LA SCIURA</span>
+            </button>
+          </div>
+
+          <div class="hero-cta-row">
+            <button id="btn-hero-online" class="btn btn-gold" type="button">📡 Sfida Online Live</button>
+            <button id="btn-hero-play" class="btn btn-green" type="button">🔥 1v1 Locale</button>
+            <button id="btn-play-duel" class="btn btn-red btn-sm" type="button">🎭 Lite Musta-Sciura</button>
+            <button id="btn-open-lab" class="btn btn-dark btn-sm" type="button">Lab (15)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Daily Milanese Quote -->
+      <section class="quote-card" aria-label="Perla milanese del giorno">
+        <span class="quote-label">Perla Milanese del Giorno</span>
+        <p id="quote-milanese" class="quote-milanese">“Te se un garghir patentaa.”</p>
+        <p id="quote-trans" class="quote-trans">Caricamento in corso…</p>
+        <div class="quote-actions">
+          <button id="btn-quote-react" class="btn btn-dark btn-sm" type="button">Reazione</button>
+          <button id="btn-quote-next" class="btn btn-gold btn-sm" type="button">Altra Perla ↻</button>
+        </div>
+      </section>
+
+      <!-- Modes Grid -->
+      <div class="section-head">
+        <h2 class="section-title">Arena & Modalità</h2>
+        <span class="section-tag">Coaster NFC Map</span>
+      </div>
+
+      <section class="mode-grid">
+        <button class="mode-card accent-orange span-2" type="button" data-action="open-escape">
+          <span class="mode-badge live">NUOVO!</span>
+          <div>
+            <div class="mode-emoji">🏃💨 🩴</div>
+            <h3 class="mode-title">Fuga dalla Sciura! (Arcade)</h3>
+            <p class="mode-desc">Monta la TUA faccia sul personaggio, schiva le pizze di Musta (Solo o Online 1v1) e non farti sculacciare dalla Sciura!</p>
+          </div>
+        </button>
+
+        <button class="mode-card accent-green" type="button" data-action="play-infame">
+          <span class="mode-badge live">LIVE</span>
+          <div>
+            <div class="mode-emoji">🎚️</div>
+            <h3 class="mode-title">Quanto sei Infame?</h3>
+            <p class="mode-desc">Slider segreto + scommessa sul lato oscuro dell'altro.</p>
+          </div>
+        </button>
+
+        <button class="mode-card accent-gold" type="button" data-action="play-garghir">
+          <span class="mode-badge live">LIVE</span>
+          <div>
+            <div class="mode-emoji">👉</div>
+            <h3 class="mode-title">Chi è più Garghir?</h3>
+            <p class="mode-desc">Accuse cieche e 15 secondi di Difesa d'Ufficio.</p>
+          </div>
+        </button>
+
+        <button class="mode-card accent-cyan" type="button" data-action="open-online">
+          <span class="mode-badge live">LIVE</span>
+          <div>
+            <div class="mode-emoji">📡</div>
+            <h3 class="mode-title">Stanza Online Live</h3>
+            <p class="mode-desc">Codice 4 lettere via WhatsApp + sabotaggi live.</p>
+          </div>
+        </button>
+
+        <button class="mode-card accent-purple" type="button" data-action="open-archive">
+          <span class="mode-badge live">LIVE</span>
+          <div>
+            <div class="mode-emoji">🗂️</div>
+            <h3 class="mode-title">Archivio Vergogna</h3>
+            <p class="mode-desc">Storico vittorie 1v1 e peggiori confessioni salvate.</p>
+          </div>
+        </button>
+
+        <button class="mode-card accent-red" type="button" data-action="open-emergency">
+          <span class="mode-badge live">LIVE</span>
+          <div>
+            <div class="mode-emoji">🚨</div>
+            <h3 class="mode-title">Allerta Scientifica</h3>
+            <p class="mode-desc">La schermata segreta per gli sticker NFC a sorpresa.</p>
+          </div>
+        </button>
+
+        <button class="mode-card accent-dark" type="button" data-action="open-studio">
+          <span class="mode-badge live">LIVE</span>
+          <div>
+            <div class="mode-emoji">🔐</div>
+            <h3 class="mode-title">Creator Studio</h3>
+            <p class="mode-desc">Pannello PIN per lanciare nuovi pacchetti dal telefono.</p>
+          </div>
+        </button>
+      </section>
+
+      <!-- Soundboard -->
+      <div class="section-head">
+        <h2 class="section-title">Effetti Audio (Zero MP3)</h2>
+        <span class="section-tag">LIVE</span>
+      </div>
+      <section class="panel">
+        <div class="sfx-grid">
+          <button class="btn btn-dark btn-sm" type="button" data-sfx="stamp">Timbro</button>
+          <button class="btn btn-red btn-sm" type="button" data-sfx="buzzer">Buzzer</button>
+          <button class="btn btn-gold btn-sm" type="button" data-sfx="siren">Sirena</button>
+          <button class="btn btn-dark btn-sm" type="button" data-sfx="sting">Dramma</button>
+          <button class="btn btn-dark btn-sm" type="button" data-sfx="gasp">Gasp</button>
+          <button class="btn btn-green btn-sm" type="button" data-sfx="win">Vittoria</button>
+        </div>
+      </section>
+
+      <!-- NFC Simulator -->
+      <div class="section-head">
+        <h2 class="section-title">Simulatore Tag NFC</h2>
+        <span class="section-tag">URL Router</span>
+      </div>
+      <section class="panel">
+        <div id="nfc-sim-grid" class="chip-grid"></div>
+        <div id="route-status" class="route-status">Rotta attiva: (nessun parametro)</div>
+      </section>
+    </main>
+
+    <!-- ================= VIEW: LOBBY ================= -->
+    <section id="view-lobby" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">Prepara la Sfida (1v1 Locale)</h2>
+        <button id="btn-lobby-back" class="btn btn-dark btn-sm" type="button">← Arena</button>
+      </div>
+
+      <div class="panel">
+        <div class="field-label">1. Scegli Modalità</div>
+        <div class="toggle-pair">
+          <button type="button" class="select-pill" data-lobby-mode="infame">🎚️ Quanto sei Infame?</button>
+          <button type="button" class="select-pill" data-lobby-mode="garghir">👉 Chi è più Garghir?</button>
+        </div>
+
+        <div class="form-row" style="margin-top: 12px;">
+          <div>
+            <label class="field-label" for="input-p1">Giocatore 1</label>
+            <input id="input-p1" class="text-input" type="text" maxlength="18" placeholder="Tu" />
+          </div>
+          <div>
+            <label class="field-label" for="input-p2">Giocatore 2</label>
+            <input id="input-p2" class="text-input" type="text" maxlength="18" placeholder="L'Infame" />
+          </div>
+        </div>
+
+        <div class="field-label" style="margin-top: 10px;">2. Numero di Round</div>
+        <div class="toggle-triple">
+          <button type="button" class="select-pill" data-lobby-rounds="3">3 Round</button>
+          <button type="button" class="select-pill" data-lobby-rounds="5">5 Round</button>
+          <button type="button" class="select-pill" data-lobby-rounds="7">7 Round</button>
+        </div>
+
+        <div class="field-label" style="margin-top: 12px;">3. Livello di Piccantezza</div>
+        <div id="lobby-spice-grid" class="spice-grid"></div>
+
+        <div class="field-label" style="margin-top: 12px;">4. Mazzi Attivi</div>
+        <div id="lobby-deck-grid" class="deck-grid"></div>
+
+        <div id="lobby-pool-info" class="pool-info"></div>
+        <div id="lobby-local-stats" class="pool-stats hidden"></div>
+
+        <button id="btn-start-match" class="btn btn-green btn-block" type="button" style="margin-top: 12px; padding: 13px;">
+          INIZIA SFIDA →
+        </button>
+
+        <div class="hero-cta-row" style="margin-top: 10px; justify-content: space-between;">
+          <button id="btn-open-custom" class="btn btn-gold btn-sm" type="button">➕ Aggiungi Domanda al Volo</button>
+          <button id="btn-lobby-reset-seen" class="btn btn-dark btn-sm" type="button">↻ Rimescola Viste</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: PASS PHONE CURTAIN ================= -->
+    <section id="view-pass" class="view hidden">
+      <div class="panel pass-card">
+        <span class="hero-eyebrow" style="background: var(--gold);">PASSAGGIO SEGRETO</span>
+        <div id="pass-portrait" class="char-portrait small" style="margin: 10px auto;"></div>
+        <h2 class="pass-title">Passa il telefono a <span id="pass-next-name">G2</span></h2>
+        <p id="pass-hint" class="hero-sub">Non sbirciare, infame!</p>
+        <button id="btn-pass-ready" class="btn btn-green btn-block" type="button" style="padding: 14px;">
+          SONO IO, PRONTO!
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: MODE 1 — QUANTO SEI INFAME? ================= -->
+    <section id="view-infame" class="view hidden">
+      <div class="game-hud">
+        <span id="hud-mode" class="hud-tag">QUANTO SEI INFAME?</span>
+        <span id="hud-round" class="hud-round">ROUND 1/5</span>
+        <div class="hud-scores">
+          <span><strong id="hud-p1-name">P1</strong>: <em id="hud-p1-score">0 pt</em></span>
+          <span><strong id="hud-p2-name">P2</strong>: <em id="hud-p2-score">0 pt</em></span>
+        </div>
+      </div>
+
+      <div id="inf-timer-wrap" class="timer-wrap hidden">
+        <div id="inf-timer-label" class="timer-label">TURBO ANSIA: 10s</div>
+        <div class="timer-track"><div id="inf-timer-bar" class="timer-bar"></div></div>
+      </div>
+
+      <div id="inf-mod-banner" class="mod-banner hidden"></div>
+
+      <div class="panel game-panel">
+        <div class="prompt-meta">
+          <span id="inf-turn-pill" class="turn-pill">TURNO DI P1</span>
+          <span id="inf-deck-pill" class="section-tag">Amici</span>
+        </div>
+        <h2 id="inf-prompt-text" class="game-prompt"></h2>
+
+        <div class="slider-block">
+          <div class="slider-head">
+            <label id="inf-self-label" for="inf-self-slider">La tua risposta</label>
+            <span id="inf-self-val" class="slider-val">50%</span>
+          </div>
+          <input id="inf-self-slider" class="big-slider" type="range" />
+          <div class="slider-bounds">
+            <span id="inf-low-label">Min</span>
+            <span id="inf-high-label">Max</span>
+          </div>
+        </div>
+
+        <div class="slider-block bet-block">
+          <div class="slider-head">
+            <label id="inf-bet-label" for="inf-bet-slider">La tua scommessa</label>
+            <span id="inf-bet-val" class="slider-val gold">50%</span>
+          </div>
+          <input id="inf-bet-slider" class="big-slider slider-gold" type="range" />
+        </div>
+
+        <button id="btn-inf-lock" class="btn btn-green btn-block" type="button" style="padding: 13px;">BLOCCA & PASSA</button>
+        <div class="hero-cta-row" style="margin-top: 10px; justify-content: space-between;">
+          <button id="btn-inf-shield" class="btn btn-gold btn-sm" type="button">🛡️ Scudo di Musta</button>
+          <button id="btn-inf-quit" class="btn btn-dark btn-sm" type="button">Esci</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: MODE 2 — CHI È PIÙ GARGHIR? ================= -->
+    <section id="view-garghir" class="view hidden">
+      <div class="game-hud">
+        <span class="hud-tag">CHI È PIÙ GARGHIR?</span>
+        <span id="gar-hud-round" class="hud-round">ROUND 1/5</span>
+        <div class="hud-scores">
+          <span><strong id="gar-hud-p1-name">P1</strong>: <em id="gar-hud-p1-score">0 pt</em></span>
+          <span><strong id="gar-hud-p2-name">P2</strong>: <em id="gar-hud-p2-score">0 pt</em></span>
+        </div>
+      </div>
+
+      <div id="gar-timer-wrap" class="timer-wrap hidden">
+        <div id="gar-timer-label" class="timer-label">TURBO ANSIA: 10s</div>
+        <div class="timer-track"><div id="gar-timer-bar" class="timer-bar"></div></div>
+      </div>
+
+      <div id="gar-mod-banner" class="mod-banner hidden"></div>
+
+      <div class="panel game-panel">
+        <div class="prompt-meta">
+          <span id="gar-turn-pill" class="turn-pill">VOTO DI P1</span>
+          <span id="gar-deck-pill" class="section-tag">Corna</span>
+        </div>
+        <h2 id="gar-prompt-text" class="game-prompt"></h2>
+
+        <div class="vote-grid">
+          <button id="btn-gar-vote-0" class="vote-card" type="button"></button>
+          <button id="btn-gar-vote-1" class="vote-card" type="button"></button>
+        </div>
+
+        <div class="hero-cta-row" style="margin-top: 12px; justify-content: space-between;">
+          <button id="btn-gar-shield" class="btn btn-gold btn-sm" type="button">🛡️ Scudo di Musta</button>
+          <button id="btn-gar-quit" class="btn btn-dark btn-sm" type="button">Esci</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: REVEAL & DEFENSE ================= -->
+    <section id="view-reveal" class="view hidden">
+      <div class="panel game-panel">
+        <div style="text-align: center;">
+          <span id="rev-title" class="hero-eyebrow" style="background: var(--red); color: var(--ink);">RIVELAZIONE</span>
+        </div>
+        <p id="rev-prompt" class="rev-prompt"></p>
+        <div id="rev-grid" class="rev-grid"></div>
+        <div id="rev-note" class="rev-note hidden"></div>
+
+        <!-- Character commentary -->
+        <div class="rev-judge-row">
+          <div id="rev-portrait" class="char-portrait tiny"></div>
+          <div class="rev-judge-bubble">
+            <strong id="rev-char-name">Musta</strong>
+            <p id="rev-char-line"></p>
+          </div>
+        </div>
+
+        <div style="margin-top: 10px;">
+          <button id="btn-rev-archive" class="btn btn-dark btn-sm btn-block" type="button">📌 Salva nell'Archivio</button>
+        </div>
+
+        <!-- Standard Next button -->
+        <div id="rev-actions-standard" style="margin-top: 10px;">
+          <button id="btn-rev-next" class="btn btn-green btn-block" type="button" style="padding: 13px;">PROSSIMO ROUND →</button>
+        </div>
+
+        <!-- 15s Difesa d'Ufficio -->
+        <div id="rev-defense-wrap" class="defense-box hidden">
+          <div id="def-timer-label" class="timer-label">DIFESA D'UFFICIO: 15s</div>
+          <div class="timer-track"><div id="def-timer-bar" class="timer-bar"></div></div>
+          <p class="def-caption">Leggi e difendi ad alta voce questa scusa assurda:</p>
+          <blockquote id="def-excuse-text" class="def-quote"></blockquote>
+          <button id="btn-def-start" class="btn btn-gold btn-block" type="button">▶ AVVIA 15 SECONDI!</button>
+          <div id="def-verdict-btns" class="hidden">
+            <p id="def-judge-label" class="def-caption"></p>
+            <div class="toggle-pair">
+              <button id="btn-def-pass" class="btn btn-green btn-sm" type="button">✅ Credibile (+2)</button>
+              <button id="btn-def-fail" class="btn btn-red btn-sm" type="button">❌ Cazzata! (+2 Accusa)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: SUMMARY CERTIFICATE ================= -->
+    <section id="view-summary" class="view hidden">
+      <div class="cert-card">
+        <div class="hazard-strip" aria-hidden="true"></div>
+        <div class="cert-body">
+          <div id="sum-case-id" class="cert-case">REFERTO UFFICIALE · GM-000</div>
+          <h2 id="sum-winner" class="cert-title">CAMPIONE</h2>
+          <span id="sum-mode-tag" class="section-tag"></span>
+          <div id="sum-portrait" class="char-portrait small" style="margin: 12px auto;"></div>
+          <p id="sum-char-quote" class="speech-bubble"></p>
+          <div id="sum-grid" class="rev-grid" style="margin-top: 14px;"></div>
+          <p id="sum-verdict" class="cert-note"></p>
+          <div class="hero-cta-row" style="margin-top: 14px; justify-content: center;">
+            <button id="btn-sum-rematch" class="btn btn-green" type="button">🔄 Rivincita</button>
+            <button id="btn-sum-switch" class="btn btn-gold" type="button">Cambia Modalità</button>
+            <button id="btn-sum-home" class="btn btn-dark btn-sm" type="button">Home</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: CHARACTER LAB ================= -->
+    <section id="view-lab" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">Lab Espressioni · Director</h2>
+        <button id="btn-lab-back" class="btn btn-dark btn-sm" type="button">← Arena</button>
+      </div>
+
+      <div class="panel">
+        <div class="lab-preview-box">
+          <div id="lab-portrait" class="char-portrait"></div>
+          <div id="lab-meta-pill" class="char-meta-pill">Musta · neutral</div>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label class="field-label" for="lab-char-select">Personaggio</label>
+            <select id="lab-char-select" class="select-input">
+              <option value="musta">Musta</option>
+              <option value="sciura">La Sciura</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="lab-anim-select">Animazione</label>
+            <select id="lab-anim-select" class="select-input">
+              <option value="entrance">Entrance</option>
+              <option value="bounce">Bounce</option>
+              <option value="zoom">Zoom</option>
+              <option value="shake">Shake</option>
+              <option value="tilt">Tilt</option>
+              <option value="panic">Panic</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-label">15 Espressioni Esplicite</div>
+        <div id="lab-expr-grid" class="expr-grid"></div>
+
+        <div class="hero-cta-row" style="margin-top: 8px;">
+          <button id="btn-lab-card" class="btn btn-green btn-sm" type="button">Apri Reaction Card</button>
+          <button id="lab-source-toggle" class="icon-btn" type="button">Fonte: Badge SVG</button>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2 class="section-title">Test Timbri “Disturbo” Live</h2>
+        <span class="section-tag">Anteprima M3</span>
+      </div>
+      <div class="panel">
+        <div class="chip-grid">
+          <button class="btn btn-red btn-sm" type="button" data-stamp="BUGIARDO!">BUGIARDO!</button>
+          <button class="btn btn-gold btn-sm" type="button" data-stamp="INFAME!">INFAME!</button>
+          <button class="btn btn-red btn-sm" type="button" data-stamp="CORNA ALERT!">CORNA ALERT!</button>
+          <button class="btn btn-green btn-sm" type="button" data-stamp="TE SE MAT!">TE SE MAT!</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: EMERGENCY ================= -->
+    <section id="view-emergency" class="view hidden">
+      <div class="emergency-card">
+        <div id="emg-code" class="emergency-bar">CODICE ROSSO · GM-404</div>
+        <div class="emergency-body">
+          <div style="display:flex; justify-content:center;">
+            <div id="emg-portrait" class="char-portrait small"></div>
+          </div>
+          <h2 id="emg-title" class="emergency-title">PICCO ANOMALO DI GARGHIRAGGINE</h2>
+          <p id="emg-detail" class="emergency-detail"></p>
+          <div id="emg-rx" class="emergency-rx"></div>
+          <div class="hero-cta-row" style="justify-content:center;">
+            <button id="btn-emg-new" class="btn btn-red" type="button">Altra Emergenza</button>
+            <button id="btn-emg-exit" class="btn btn-gold" type="button">Torna all'Arena</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- ================= VIEW: ONLINE HUB (M3) ================= -->
+    <section id="view-online" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">Sfida Online Live (4 Lettere)</h2>
+        <button id="btn-online-back" class="btn btn-dark btn-sm" type="button">← Arena</button>
+      </div>
+
+      <div id="online-mode-badge" class="sync-banner is-local"></div>
+
+      <div class="panel">
+        <label class="field-label" for="online-nickname">Il tuo Nome / Soprannome</label>
+        <input id="online-nickname" class="text-input" type="text" maxlength="18" placeholder="Es. Mohamed" />
+
+        <div class="online-split">
+          <div class="online-box">
+            <h3>Crea una Nuova Stanza</h3>
+            <p class="mode-desc">Genera un codice a 4 lettere e manda il link su WhatsApp.</p>
+            <button id="btn-online-create" class="btn btn-green btn-block" type="button" style="margin-top: 10px;">
+              + CREA STANZA LIVE
+            </button>
+          </div>
+
+          <div class="online-box">
+            <h3>Entra con Codice</h3>
+            <input id="online-join-code" class="text-input code-input" type="text" maxlength="4" placeholder="GARG" />
+            <button id="btn-online-join" class="btn btn-gold btn-block" type="button" style="margin-top: 8px;">
+              ENTRA →
+            </button>
+          </div>
+        </div>
+
+        <div id="online-status-msg" class="custom-feedback" style="text-align:center;"></div>
+
+        <button id="btn-online-fb-help" class="btn btn-dark btn-sm btn-block" type="button" style="margin-top: 12px;">
+          ⚙️ Come collegare Firebase gratis (2 telefoni su Internet)
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: ROOM WAITING LOBBY (M3) ================= -->
+    <section id="view-room-lobby" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">Stanza Live · Attesa</h2>
+        <button id="btn-rl-leave" class="btn btn-dark btn-sm" type="button">Esci</button>
+      </div>
+
+      <div class="panel" style="text-align:center;">
+        <span class="field-label">Codice Stanza da condividere</span>
+        <div id="rl-code" class="big-room-code">GARG</div>
+        <div class="hero-cta-row" style="justify-content:center; margin-top: 10px;">
+          <button id="btn-rl-copy" class="btn btn-gold btn-sm" type="button">📋 Copia Link</button>
+          <button id="btn-rl-whatsapp" class="btn btn-green btn-sm" type="button">💬 Invia su WhatsApp</button>
+        </div>
+        <div id="rl-copy-msg" class="custom-feedback"></div>
+
+        <div class="rev-grid" style="margin-top: 14px;">
+          <div id="rl-p0" class="player-slot"></div>
+          <div id="rl-p1" class="player-slot"></div>
+        </div>
+      </div>
+
+      <div id="rl-host-controls" class="panel">
+        <div class="field-label">Impostazioni Partita (Solo Host)</div>
+        <div class="toggle-pair">
+          <button type="button" class="select-pill" data-rl-mode="infame">🎚️ Quanto sei Infame?</button>
+          <button type="button" class="select-pill" data-rl-mode="garghir">👉 Chi è più Garghir?</button>
+        </div>
+        <div class="toggle-triple" style="margin-top: 8px;">
+          <button type="button" class="select-pill" data-rl-rounds="3">3 Round</button>
+          <button type="button" class="select-pill" data-rl-rounds="5">5 Round</button>
+          <button type="button" class="select-pill" data-rl-rounds="7">7 Round</button>
+        </div>
+        <div class="toggle-triple" style="margin-top: 8px;">
+          <button type="button" class="select-pill" data-rl-spice="1">😇 Soft</button>
+          <button type="button" class="select-pill" data-rl-spice="2">🌶️ Infami</button>
+          <button type="button" class="select-pill" data-rl-spice="3">🔥 18+</button>
+        </div>
+        <button id="btn-rl-start" class="btn btn-green btn-block" type="button" style="margin-top: 12px; padding: 13px;">
+          AVVIA SFIDA LIVE →
+        </button>
+      </div>
+
+      <div id="rl-guest-wait" class="panel hidden" style="text-align:center;">
+        <p id="rl-guest-summary" class="mode-desc" style="color: var(--ink); font-weight: 700;"></p>
+        <p class="mode-desc" style="margin-top: 6px;">⏳ In attesa che l'Host premi Avvia…</p>
+      </div>
+
+      <div class="panel">
+        <div class="field-label">Prova i Timbri “Disturbo” (sull'altro schermo!)</div>
+        <div id="rl-sabotage-bar" class="chip-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: ONLINE GAMEPLAY (M3) ================= -->
+    <section id="view-online-game" class="view hidden">
+      <div class="game-hud">
+        <span id="og-code-pill" class="hud-tag">STANZA GARG</span>
+        <span id="og-round-pill" class="hud-round">ROUND 1/5</span>
+        <div class="hud-scores">
+          <span id="og-p0-hud"></span>
+          <span id="og-p1-hud"></span>
+        </div>
+      </div>
+
+      <div id="og-timer-wrap" class="timer-wrap hidden">
+        <div id="og-timer-label" class="timer-label">TURBO ANSIA: 10s</div>
+        <div class="timer-track"><div id="og-timer-bar" class="timer-bar"></div></div>
+      </div>
+
+      <div id="og-mod-banner" class="mod-banner hidden"></div>
+
+      <div class="panel game-panel">
+        <div id="og-other-status" class="pool-stats" style="margin: 0 0 8px;"></div>
+        <h2 id="og-prompt" class="game-prompt"></h2>
+
+        <!-- Infame inputs -->
+        <div id="og-input-infame" class="hidden">
+          <div class="slider-block">
+            <div class="slider-head">
+              <label id="og-self-label" for="og-self-slider">La tua risposta</label>
+              <span id="og-self-val" class="slider-val">50%</span>
+            </div>
+            <input id="og-self-slider" class="big-slider" type="range" />
+            <div class="slider-bounds">
+              <span id="og-low-label">Min</span>
+              <span id="og-high-label">Max</span>
+            </div>
+          </div>
+
+          <div class="slider-block bet-block">
+            <div class="slider-head">
+              <label id="og-bet-label" for="og-bet-slider">La tua scommessa</label>
+              <span id="og-bet-val" class="slider-val gold">50%</span>
+            </div>
+            <input id="og-bet-slider" class="big-slider slider-gold" type="range" />
+          </div>
+
+          <button id="btn-og-lock-infame" class="btn btn-green btn-block" type="button" style="padding: 13px;">
+            🔒 BLOCCA RISPOSTA
+          </button>
+        </div>
+
+        <!-- Garghir inputs -->
+        <div id="og-input-garghir" class="hidden">
+          <div class="vote-grid">
+            <button id="btn-og-vote-0" class="vote-card" type="button"></button>
+            <button id="btn-og-vote-1" class="vote-card" type="button"></button>
+          </div>
+        </div>
+
+        <!-- Waiting + Sabotage Bar -->
+        <div id="og-waiting-box" class="hidden" style="text-align:center;">
+          <p id="og-wait-text" class="rev-note" style="margin-bottom: 12px;"></p>
+          <div class="field-label">🔥 Spara un Timbro Disturbo sullo schermo dell'altro!</div>
+          <div id="og-sabotage-bar" class="chip-grid" style="justify-content:center;"></div>
+        </div>
+
+        <div class="hero-cta-row" style="margin-top: 12px; justify-content: space-between;">
+          <button id="btn-og-shield" class="btn btn-gold btn-sm" type="button">🛡️ Scudo di Musta</button>
+          <button id="btn-og-leave" class="btn btn-dark btn-sm" type="button">Esci</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: ONLINE REVEAL & SYNCED DEFENSE (M3) ================= -->
+    <section id="view-online-reveal" class="view hidden">
+      <div class="panel game-panel">
+        <div style="text-align:center;">
+          <span id="or-title" class="hero-eyebrow" style="background: var(--red); color: var(--ink);">RIVELAZIONE LIVE</span>
+        </div>
+        <p id="or-prompt" class="rev-prompt"></p>
+        <div id="or-grid" class="rev-grid"></div>
+        <div id="or-note" class="rev-note"></div>
+
+        <div class="rev-judge-row">
+          <div id="or-portrait" class="char-portrait tiny"></div>
+          <div class="rev-judge-bubble">
+            <strong id="or-char-name">Musta</strong>
+            <p id="or-char-line"></p>
+          </div>
+        </div>
+
+        <!-- Synced Defense Box -->
+        <div id="or-defense-box" class="defense-box hidden">
+          <div id="or-def-timer-wrap">
+            <div id="or-def-timer-label" class="timer-label">DIFESA D'UFFICIO: 15s</div>
+            <div class="timer-track"><div id="or-def-timer-bar" class="timer-bar"></div></div>
+          </div>
+          <blockquote id="or-def-excuse" class="def-quote" style="margin-top: 8px;"></blockquote>
+          <div id="or-def-judge-btns" class="toggle-pair hidden">
+            <button id="btn-or-def-pass" class="btn btn-green btn-sm" type="button">✅ Credibile (+2)</button>
+            <button id="btn-or-def-fail" class="btn btn-red btn-sm" type="button">❌ Cazzata! (+2)</button>
+          </div>
+          <p id="or-def-wait-judge" class="def-caption hidden"></p>
+        </div>
+
+        <div style="margin-top: 12px;">
+          <button id="btn-or-archive" class="btn btn-dark btn-sm btn-block" type="button">📌 Salva nell'Archivio</button>
+        </div>
+
+        <div id="or-next-wrap" style="margin-top: 10px;">
+          <button id="btn-or-next" class="btn btn-green btn-block" type="button" style="padding: 13px;">PROSSIMO ROUND →</button>
+          <p id="or-wait-next" class="def-caption hidden"></p>
+        </div>
+
+        <div style="margin-top: 12px;">
+          <div class="field-label">🔥 Timbri Disturbo Live</div>
+          <div id="or-sabotage-bar" class="chip-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: ONLINE SUMMARY (M3) ================= -->
+    <section id="view-online-summary" class="view hidden">
+      <div class="cert-card">
+        <div class="hazard-strip" aria-hidden="true"></div>
+        <div class="cert-body">
+          <div id="os-case" class="cert-case">REFERTO LIVE</div>
+          <h2 id="os-winner" class="cert-title">CAMPIONE</h2>
+          <div id="os-portrait" class="char-portrait small" style="margin: 12px auto;"></div>
+          <p id="os-quote" class="speech-bubble"></p>
+          <div id="os-grid" class="rev-grid" style="margin-top: 14px;"></div>
+          <div class="hero-cta-row" style="margin-top: 14px; justify-content:center;">
+            <button id="btn-os-rematch" class="btn btn-green" type="button">🔄 Torna in Stanza</button>
+            <button id="btn-os-archive" class="btn btn-gold" type="button">🗂️ Archivio Vergogna</button>
+            <button id="btn-os-home" class="btn btn-dark btn-sm" type="button">Home</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: ARCHIVIO DELLA VERGOGNA (M3) ================= -->
+    <section id="view-archive" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">Archivio della Vergogna</h2>
+        <button id="btn-archive-back" class="btn btn-dark btn-sm" type="button">← Arena</button>
+      </div>
+
+      <div id="archive-sync-pill" class="pool-info" style="margin-top:0; margin-bottom: 12px;"></div>
+
+      <div class="section-head" style="margin-top: 8px;">
+        <h3 class="section-title">Classifica Rivalità 1v1</h3>
+        <span class="section-tag">Eterna</span>
+      </div>
+      <div id="archive-ledger" class="panel"></div>
+
+      <div class="section-head">
+        <h3 class="section-title">Bacheca delle Confessioni</h3>
+        <button id="btn-archive-clear" class="btn btn-red btn-sm" type="button">Svuota</button>
+      </div>
+      <div id="archive-list"></div>
+    </section>
+
+    
+    <!-- ================= VIEW: CREATOR STUDIO (PIN PROTECTED · M4) ================= -->
+    <section id="view-studio" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">🔐 Creator Studio (Regia)</h2>
+        <button id="btn-studio-back" class="btn btn-dark btn-sm" type="button">← Arena</button>
+      </div>
+
+      <div id="studio-sync-pill" class="pool-info" style="margin-top:0; margin-bottom: 12px;"></div>
+
+      <!-- PIN Lock Screen -->
+      <div id="studio-lock-box" class="panel pin-box">
+        <div style="font-size: 2.5rem;">🔒</div>
+        <h3 class="mode-title" style="margin-top: 6px;">Area Riservata al Creatore</h3>
+        <p class="mode-desc" style="color: var(--muted); margin-top: 4px;">Inserisci il PIN per pubblicare Secret Drops dal telefono. (PIN iniziale: <strong>1234</strong>)</p>
+        <input id="studio-pin-input" class="text-input pin-input" type="password" inputmode="numeric" maxlength="8" placeholder="••••" />
+        <div id="studio-pin-error" class="custom-feedback"></div>
+        <button id="btn-studio-unlock" class="btn btn-green" type="button" style="margin-top: 10px;">SBLOCCA REGIA →</button>
+      </div>
+
+      <!-- Unlocked Studio -->
+      <div id="studio-panel" class="hidden">
+        <div class="toggle-quad" style="margin-bottom: 12px;">
+          <button type="button" class="select-pill is-selected" data-studio-tab="drop">🚀 Drops</button>
+          <button type="button" class="select-pill" data-studio-tab="content">✍️ Carte</button>
+          <button type="button" class="select-pill" data-studio-tab="avatars">🎭 Avatar</button>
+          <button type="button" class="select-pill" data-studio-tab="settings">🎨 Tema/PIN</button>
+        </div>
+
+        <!-- TAB 1: SECRET DROPS -->
+        <div id="studio-pane-drop" class="studio-tab-pane">
+          <div class="panel studio-drop-card">
+            <h3 class="mode-title" style="margin-bottom: 6px;">🚀 Lancia un Secret Drop Live</h3>
+            <p class="mode-desc" style="color: inherit; opacity: 0.88; margin-bottom: 10px;">
+              Scrivi nuove domande dal tuo telefono e premi <strong>Pubblica</strong>: appena il tuo amico tocca il quadro o un coaster, gli esplode l'avviso con coriandoli!
+            </p>
+            <div id="studio-last-drop" class="pool-info" style="margin: 0 0 10px;"></div>
+
+            <label class="field-label" for="drop-title">Titolo del Pacchetto Segreto</label>
+            <input id="drop-title" class="text-input" type="text" placeholder="Es. SPECIALE DISASTRO SABATO SERA" />
+
+            <label class="field-label" for="drop-message" style="margin-top: 8px;">Messaggio annuncio di Musta/Sciura</label>
+            <input id="drop-message" class="text-input" type="text" placeholder="Es. Wallahi habibi, nuove domande fresche sullo scandalo di ieri!" />
+
+            <div class="form-row" style="margin-top: 8px;">
+              <div>
+                <label class="field-label" for="drop-mode">Modalità</label>
+                <select id="drop-mode" class="select-input">
+                  <option value="infame">🎚️ Quanto sei Infame?</option>
+                  <option value="garghir">👉 Chi è più Garghir?</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="drop-deck">Mazzo</label>
+                <select id="drop-deck" class="select-input">
+                  <option value="privato">🔒 Il Nostro Mazzo</option>
+                  <option value="senza_filtri">🤬 Senza Filtri 18+</option>
+                  <option value="corna">🚩 Corna & Red Flag</option>
+                  <option value="amici">🗡️ Amici Infami</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label class="field-label" for="drop-spice">Piccantezza</label>
+                <select id="drop-spice" class="select-input">
+                  <option value="1">1 · Soft</option>
+                  <option value="2">2 · Infami</option>
+                  <option value="3" selected>3 · 18+ Senza Filtri</option>
+                </select>
+              </div>
+              <div id="drop-scale-wrap">
+                <label class="field-label" for="drop-scale">Scala Slider</label>
+                <select id="drop-scale" class="select-input">
+                  <option value="percent">0–100%</option>
+                  <option value="euro">0–2000€</option>
+                  <option value="giorni">0–365 giorni</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="field-label" for="drop-lines">Domande (scrivine 1 per riga!)</label>
+            <textarea id="drop-lines" class="text-area" rows="4" placeholder="Per quanti euro racconteresti cos'è successo venerdì scorso?&#10;Quanto menti in percentuale quando dici che torni presto?"></textarea>
+
+            <div id="drop-feedback" class="custom-feedback"></div>
+
+            <div class="hero-cta-row" style="margin-top: 10px;">
+              <button id="btn-publish-drop" class="btn btn-red" type="button" style="flex:1;">🚀 PUBBLICA DROP LIVE</button>
+              <button id="btn-test-drop-popup" class="btn btn-gold btn-sm" type="button">👁️ Anteprima Avviso</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: LIVE CONTENT MANAGER -->
+        <div id="studio-pane-content" class="studio-tab-pane hidden">
+          <div class="panel">
+            <h3 class="mode-title" style="margin-bottom: 8px;">➕ Singola Domanda con Roast Custom</h3>
+            <div class="form-row">
+              <div>
+                <label class="field-label" for="sp-mode">Modalità</label>
+                <select id="sp-mode" class="select-input">
+                  <option value="infame">Quanto sei Infame?</option>
+                  <option value="garghir">Chi è più Garghir?</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="sp-deck">Mazzo</label>
+                <select id="sp-deck" class="select-input">
+                  <option value="privato">🔒 Il Nostro Mazzo</option>
+                  <option value="senza_filtri">🤬 Senza Filtri 18+</option>
+                  <option value="corna">🚩 Corna & Red Flag</option>
+                  <option value="amici">🗡️ Amici Infami</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label class="field-label" for="sp-spice">Piccantezza</label>
+                <select id="sp-spice" class="select-input">
+                  <option value="1">1 · Soft</option>
+                  <option value="2">2 · Infami</option>
+                  <option value="3" selected>3 · 18+</option>
+                </select>
+              </div>
+              <div id="sp-scale-wrap">
+                <label class="field-label" for="sp-scale">Scala</label>
+                <select id="sp-scale" class="select-input">
+                  <option value="percent">0–100%</option>
+                  <option value="euro">0–2000€</option>
+                  <option value="giorni">0–365 giorni</option>
+                </select>
+              </div>
+            </div>
+            <label class="field-label" for="sp-text">Testo domanda</label>
+            <textarea id="sp-text" class="text-area" rows="2" placeholder="Scrivi la domanda…"></textarea>
+            <label class="field-label" for="sp-roast" style="margin-top: 6px;">Commento/Roast opzionale di Musta o Sciura</label>
+            <input id="sp-roast" class="text-input" type="text" placeholder="Es. Wallahi che vergogna totale!" />
+            <div id="sp-feedback" class="custom-feedback"></div>
+            <div class="hero-cta-row" style="margin-top: 8px;">
+              <button id="btn-sp-save" class="btn btn-green btn-sm" type="button" style="flex:1;">Salva nel Cloud</button>
+              <button id="btn-studio-export" class="btn btn-dark btn-sm" type="button">📋 Backup JSON</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="mode-title" style="margin-bottom: 8px;">🗣️ Nuova Perla Milanese / Musta</h3>
+            <div class="form-row">
+              <div>
+                <label class="field-label" for="sq-char">Chi parla</label>
+                <select id="sq-char" class="select-input">
+                  <option value="sciura">🕶️ La Sciura</option>
+                  <option value="musta">🍕 Musta</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="sq-milanese">Frase principale</label>
+                <input id="sq-milanese" class="text-input" type="text" placeholder="Uè pirla..." />
+              </div>
+            </div>
+            <label class="field-label" for="sq-trans">Traduzione / Spiegazione</label>
+            <input id="sq-trans" class="text-input" type="text" placeholder="Traduzione in italiano" />
+            <label class="field-label" for="sq-comment" style="margin-top: 6px;">Commento velenoso</label>
+            <input id="sq-comment" class="text-input" type="text" placeholder="Battuta finale…" />
+            <div id="sq-feedback" class="custom-feedback"></div>
+            <button id="btn-sq-save" class="btn btn-gold btn-sm btn-block" type="button" style="margin-top: 8px;">Pubblica Perla</button>
+          </div>
+
+          <div id="studio-count-pill" class="pool-info" style="margin-bottom: 10px;"></div>
+          <div id="studio-cloud-list"></div>
+        </div>
+
+        <!-- TAB 3: AVATAR MANAGER -->
+        <div id="studio-pane-avatars" class="studio-tab-pane hidden">
+          <div class="panel" style="text-align: center;">
+            <h3 class="mode-title" style="margin-bottom: 8px;">🎭 Personalizza le 15 Pose Live</h3>
+            <p class="mode-desc" style="color: var(--muted); margin-bottom: 10px;">
+              Carica un'immagine dal telefono/PC (o incolla un link) per sovrascrivere istantaneamente qualsiasi espressione di Musta o La Sciura!
+            </p>
+            <div class="form-row">
+              <div>
+                <label class="field-label" for="av-char">Personaggio</label>
+                <select id="av-char" class="select-input">
+                  <option value="musta">🍕 Musta</option>
+                  <option value="sciura">🕶️ La Sciura</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="av-expr">Espressione (15)</label>
+                <select id="av-expr" class="select-input"></select>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:center; margin: 10px 0;">
+              <div id="av-preview" class="char-portrait"></div>
+            </div>
+            <div id="av-status" class="custom-feedback" style="margin-bottom: 10px;"></div>
+
+            <div class="hero-cta-row">
+              <label class="btn btn-green btn-sm file-pick-label">
+                📸 Carica Immagine
+                <input id="av-file" type="file" accept="image/*" />
+              </label>
+              <button id="btn-av-reset" class="btn btn-dark btn-sm" type="button">↺ Ripristina SVG</button>
+            </div>
+
+            <div class="form-row" style="margin-top: 10px; grid-template-columns: 1fr auto;">
+              <input id="av-url" class="text-input" type="url" placeholder="Oppure incolla URL immagine https://..." />
+              <button id="btn-av-url" class="btn btn-gold btn-sm" type="button">Usa Link</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: THEME, SLOGAN & PIN -->
+        <div id="studio-pane-settings" class="studio-tab-pane hidden">
+          <div class="panel">
+            <h3 class="mode-title" style="margin-bottom: 8px;">🎨 Tema Visivo Globale</h3>
+            <div class="toggle-triple">
+              <button type="button" class="select-pill" data-studio-theme="pop">🎪 Pop Caos</button>
+              <button type="button" class="select-pill" data-studio-theme="bar">🪩 Notte Bar</button>
+              <button type="button" class="select-pill" data-studio-theme="pizzeria">🍕 Pizzeria</button>
+            </div>
+
+            <label class="field-label" for="studio-slogan-input" style="margin-top: 14px;">Titolo Principale Poster</label>
+            <input id="studio-slogan-input" class="text-input" type="text" />
+
+            <label class="field-label" for="studio-sub-input" style="margin-top: 8px;">Sottotitolo Arena</label>
+            <input id="studio-sub-input" class="text-input" type="text" />
+
+            <label class="field-label" for="studio-new-pin" style="margin-top: 8px;">Cambia PIN Creator Studio (min. 4 cifre, opzionale)</label>
+            <input id="studio-new-pin" class="text-input" type="password" inputmode="numeric" maxlength="8" placeholder="Lascia vuoto per tenere il PIN attuale" />
+
+            <div id="studio-settings-msg" class="custom-feedback"></div>
+            <button id="btn-studio-save-settings" class="btn btn-green btn-block" type="button" style="margin-top: 10px;">
+              SALVA IMPOSTAZIONI CLOUD
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- ================= VIEW: MODE 3 — FUGA DALLA SCIURA! (ARCADE) ================= -->
+    <section id="view-escape" class="view hidden">
+      <div class="section-head">
+        <h2 class="section-title">🏃 Fuga dalla Sciura!</h2>
+        <button id="btn-esc-back" class="btn btn-dark btn-sm" type="button">← Arena</button>
+      </div>
+
+      <div id="esc-sync-badge" class="sync-banner is-local"></div>
+
+      <!-- STEP 1: FACE STICKER & SOLO / ONLINE SETUP -->
+      <div id="esc-setup-panel">
+        <div class="panel" style="text-align:center;">
+          <h3 class="mode-title" style="margin-bottom: 6px;">1. Monta la tua Faccia Sticker!</h3>
+          <div style="display:flex; justify-content:center; margin: 10px 0;">
+            <div id="esc-face-preview" class="face-sticker-circle"></div>
+          </div>
+          <div id="esc-face-status" class="custom-feedback" style="margin-bottom: 10px;"></div>
+          <div class="hero-cta-row">
+            <label class="btn btn-gold btn-sm file-pick-label">
+              📸 Carica Foto Faccia
+              <input id="esc-face-file" type="file" accept="image/*" />
+            </label>
+            <button id="btn-esc-face-clear" class="btn btn-dark btn-sm" type="button">↺ Default</button>
+          </div>
+
+          <label class="field-label" for="esc-nick" style="margin-top: 12px; text-align:left;">Il tuo Nome</label>
+          <input id="esc-nick" class="text-input" type="text" maxlength="16" placeholder="Es. Mohamed" />
+        </div>
+
+        <div class="panel">
+          <h3 class="mode-title" style="margin-bottom: 8px;">2. Scegli come Scappare!</h3>
+          <button id="btn-esc-solo" class="btn btn-green btn-block" type="button" style="padding: 13px;">
+            🏃 GIOCA SUBITO (SOLO / RECORD)
+          </button>
+
+          <div class="online-split" style="margin-top: 12px;">
+            <div class="online-box">
+              <h3>Gara Live 1v1</h3>
+              <p class="mode-desc">Crea una gara online e lancia pizze extra al tuo amico!</p>
+              <button id="btn-esc-create" class="btn btn-purple btn-sm btn-block" type="button" style="margin-top: 8px;">
+                + CREA GARA LIVE
+              </button>
+            </div>
+            <div class="online-box">
+              <h3>Entra in Gara</h3>
+              <input id="esc-join-code" class="text-input code-input" type="text" maxlength="4" placeholder="FUGA" />
+              <button id="btn-esc-join" class="btn btn-gold btn-sm btn-block" type="button" style="margin-top: 8px;">
+                ENTRA →
+              </button>
+            </div>
+          </div>
+          <div id="esc-online-msg" class="custom-feedback" style="text-align:center;"></div>
+        </div>
+      </div>
+
+      <!-- STEP 2: ONLINE RACE WAITING LOBBY -->
+      <div id="esc-race-lobby" class="panel hidden" style="text-align:center;">
+        <span class="field-label">Codice Gara Live Fuga dalla Sciura</span>
+        <div id="esc-rl-code" class="big-room-code">FUGA</div>
+        <div class="rev-grid" style="margin: 14px 0;">
+          <div id="esc-rl-p0" class="player-slot"></div>
+          <div id="esc-rl-p1" class="player-slot"></div>
+        </div>
+        <button id="btn-esc-rl-start" class="btn btn-green btn-block" type="button" style="padding: 13px;">
+          🏁 PARTENZA! SCAPPA DALLA SCIURA →
+        </button>
+        <p id="esc-rl-guest-wait" class="mode-desc hidden" style="margin-top: 8px;">⏳ In attesa che l'Host dia il via alla fuga…</p>
+        <button id="btn-esc-rl-leave" class="btn btn-dark btn-sm" type="button" style="margin-top: 10px;">Esci</button>
+      </div>
+
+      <!-- STEP 3: LIVE CANVAS RUNNER -->
+      <div id="esc-play-panel" class="hidden">
+        <div class="game-hud">
+          <span class="hud-tag">DISTANZA: <strong id="esc-hud-meters">0 m</strong></span>
+          <span id="esc-hud-hearts" class="hud-round">❤️❤️❤️</span>
+        </div>
+
+        <div id="esc-opp-bar" class="rev-note hidden" style="margin: 0 0 10px;">
+          <span id="esc-opp-status">Avversario: 0m</span>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas id="esc-canvas" width="520" height="270"></canvas>
+        </div>
+
+        <div class="arcade-controls">
+          <button id="btn-esc-jump" class="btn btn-green arcade-btn" type="button">⬆️ SALTA</button>
+          <button id="btn-esc-duck" class="btn btn-gold arcade-btn" type="button">⬇️ ABBASSATI</button>
+        </div>
+
+        <button id="btn-esc-sabotage" class="btn btn-red btn-block hidden" type="button" style="margin-top: 10px;">
+          🍕 Lancia Ostacolo Extra all'Avversario!
+        </button>
+
+        <div style="text-align:center; margin-top: 10px;">
+          <span class="mode-desc" style="color: var(--muted);">Tastiera PC: <strong>Spazio / ↑</strong> Salta · <strong>↓</strong> Abbassati · Prendi ⚡ per allontanare la Sciura!</span>
+        </div>
+        <button id="btn-esc-quit" class="btn btn-dark btn-sm btn-block" type="button" style="margin-top: 8px;">Ferma & Torna indietro</button>
+      </div>
+
+      <!-- STEP 4: CAPTURED + ANIMATED PUNISHMENT FINALE -->
+      <div id="esc-punish-panel" class="panel hidden" style="text-align:center;">
+        <span id="pun-badge" class="hero-eyebrow">CATTURATO!</span>
+        <h2 id="pun-title" class="emergency-title" style="margin: 6px 0 4px;">SCULACCIATA CON LA CIABATTA!</h2>
+        <p id="pun-score" class="mode-desc" style="color: var(--ink); font-weight: 800; margin-bottom: 8px;"></p>
+        <div id="pun-race-result" class="rev-note hidden" style="margin-bottom: 10px;"></div>
+
+        <div class="canvas-frame" style="margin-bottom: 12px;">
+          <canvas id="pun-canvas" width="460" height="220"></canvas>
+        </div>
+
+        <div class="rev-judge-row" style="text-align:left; margin-bottom: 12px;">
+          <div id="pun-judge-portrait" class="char-portrait tiny"></div>
+          <div class="rev-judge-bubble">
+            <strong id="pun-judge-name">La Sciura</strong>
+            <p id="pun-judge-line"></p>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <button id="btn-pun-retry" class="btn btn-green" type="button">🔄 Scappa di Nuovo!</button>
+          <button id="btn-pun-cycle" class="btn btn-gold btn-sm" type="button">🎭 Altra Punizione</button>
+        </div>
+        <div class="hero-cta-row" style="margin-top: 8px;">
+          <button id="btn-pun-archive" class="btn btn-purple btn-sm" type="button">📌 Salva Punizione nell'Archivio</button>
+          <button id="btn-pun-exit" class="btn btn-dark btn-sm" type="button">Esci</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      GARGHIROVERSE 2.0 · Caos Pop Edition + Creator Studio · Tutto editabile dal telefono
+    </footer>
+  </div>
+
+  <!-- ================= OVERLAY: CUSTOM PROMPT MODAL ================= -->
+  <div id="custom-modal" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="custom-modal-title">
+    <div class="reaction-card" style="max-width: 440px;">
+      <div class="reaction-head">
+        <span id="custom-modal-title" class="reaction-name" style="color: var(--gold);">Aggiungi Domanda</span>
+        <button id="btn-custom-close" class="btn btn-dark btn-sm" type="button">✕</button>
+      </div>
+      <div style="padding: 14px;">
+        <div class="form-row">
+          <div>
+            <label class="field-label" for="custom-mode">Modalità</label>
+            <select id="custom-mode" class="select-input">
+              <option value="infame">Quanto sei Infame?</option>
+              <option value="garghir">Chi è più Garghir?</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="custom-deck">Mazzo</label>
+            <select id="custom-deck" class="select-input">
+              <option value="privato">🔒 Il Nostro Mazzo</option>
+              <option value="amici">🗡️ Amici Infami</option>
+              <option value="corna">🚩 Corna & Red Flag</option>
+              <option value="senza_filtri">🤬 Senza Filtri 18+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div>
+            <label class="field-label" for="custom-spice">Livello Piccante</label>
+            <select id="custom-spice" class="select-input">
+              <option value="1">1 · Soft</option>
+              <option value="2" selected>2 · Amici Infami</option>
+              <option value="3">3 · Senza Filtri 18+</option>
+            </select>
+          </div>
+          <div id="custom-infame-fields">
+            <label class="field-label" for="custom-scale">Scala Slider</label>
+            <select id="custom-scale" class="select-input">
+              <option value="percent">0–100%</option>
+              <option value="euro">0–2000€</option>
+              <option value="giorni">0–365 giorni</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="field-label" for="custom-prompt-text">Testo della domanda (scrivila cattiva!)</label>
+        <textarea id="custom-prompt-text" class="text-area" rows="3" placeholder="Es: Per quanti euro racconteresti quella storia di Rimini ai genitori di..."></textarea>
+
+        <div id="custom-feedback" class="custom-feedback"></div>
+
+        <div class="hero-cta-row" style="margin-top: 10px;">
+          <button id="btn-custom-save" class="btn btn-green btn-sm" type="button" style="flex:1;">Salva nel Mazzo</button>
+          <button id="btn-custom-export" class="btn btn-dark btn-sm" type="button">Copia JSON</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= OVERLAY: REACTION CARD ================= -->
+  <div id="reaction-overlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="reaction-name">
+    <div class="reaction-card">
+      <div class="reaction-head">
+        <span id="reaction-name" class="reaction-name">Musta</span>
+        <span id="reaction-expr" class="reaction-expr">NEUTRAL</span>
+      </div>
+      <div class="reaction-body">
+        <div id="reaction-portrait" class="char-portrait"></div>
+        <p id="reaction-text" class="speech-bubble"></p>
+        <div id="reaction-progress" class="reaction-progress"></div>
+        <div class="reaction-actions">
+          <button id="reaction-close-btn" class="btn btn-dark btn-sm" type="button">Chiudi</button>
+          <button id="reaction-next-btn" class="btn btn-green btn-sm" type="button" style="flex:1;">Avanti</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= OVERLAY: STAMP ================= -->
+  <div id="stamp-overlay" class="stamp-overlay hidden" aria-hidden="true"></div>
+
+
+  <!-- ================= OVERLAY: FIREBASE SETUP HELP ================= -->
+  <div id="firebase-help-modal" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="reaction-card" style="max-width: 440px;">
+      <div class="reaction-head">
+        <span class="reaction-name" style="color: var(--green);">Attiva Firebase Gratis (3 min)</span>
+        <button id="btn-fb-help-close" class="btn btn-dark btn-sm" type="button">✕</button>
+      </div>
+      <div style="padding: 14px; font-size: 0.84rem; line-height: 1.45;">
+        <p style="margin-top:0;"><strong>1.</strong> Vai su <code>console.firebase.google.com</code> → <em>Aggiungi progetto</em> (piano <strong>Spark gratuito</strong>).</p>
+        <p><strong>2.</strong> Nel menu a sinistra: <strong>Build → Realtime Database → Crea database</strong> (Europa, modalità test).</p>
+        <p><strong>3.</strong> Impostazioni progetto (rotella) → <strong>Le tue app → icona Web (&lt;/&gt;)</strong> → copia <code>firebaseConfig</code>.</p>
+        <p><strong>4.</strong> Apri <code>data/firebase_config.js</code>, incolla i valori e imposta <code>enabled: true</code>.</p>
+        <p style="margin-bottom:0; color: var(--gold);"><strong>💡 Per testare SUBITO senza Firebase:</strong> apri questa pagina in 2 finestre del browser affiancate sul PC — si sincronizzano live in automatico!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Compat SDK (caricato solo se online; l'app funziona anche offline in Demo 2 Schede) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="data/firebase_config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/cloud_transport.js"></script>
+  <script src="js/character_stage.js"></script>
+  <script src="js/archive.js"></script>
+  <script src="js/game_engine.js"></script>
+
+  <!-- ================= OVERLAY: SECRET DROP ALERT (M4) ================= -->
+  <div id="drop-alert-modal" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="reaction-card">
+      <div class="reaction-head" style="background: var(--red);">
+        <span class="reaction-name">🔥 NUOVO DROP SEGRETO!</span>
+        <span class="reaction-expr">LIVE</span>
+      </div>
+      <div class="reaction-body">
+        <div id="drop-alert-portrait" class="char-portrait"></div>
+        <h3 id="drop-alert-title" class="emergency-title" style="font-size: 1.25rem; margin-bottom: 4px;"></h3>
+        <div id="drop-alert-meta" class="reaction-progress" style="margin-top: 0;"></div>
+        <p id="drop-alert-msg" class="speech-bubble"></p>
+        <div class="reaction-actions">
+          <button id="btn-drop-alert-close" class="btn btn-dark btn-sm" type="button">Dopo</button>
+          <button id="btn-drop-alert-play" class="btn btn-green btn-sm" type="button" style="flex:1;">GIOCA SUBITO! →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/multiplayer.js"></script>
+  <script src="js/creator_studio.js"></script>
+  <script src="js/escape_game.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

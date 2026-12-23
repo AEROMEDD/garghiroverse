@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "schemaVersion": "2.0",
+    "note": "Metti useImages: true quando copi le immagini vere (WebP o PNG) nelle cartelle characters/musta e characters/sciura. Se manca una singola posa, il motore usa automaticamente il badge SVG di QUELL'esatta espressione (zero facce sbagliate!).",
+    "fallbackMode": "svg_expression"
+  },
+  "expressionCatalog": [
+    {
+      "id": "neutral",
+      "label": "Neutro",
+      "defaultAnim": "entrance"
+    },
+    {
+      "id": "welcoming",
+      "label": "Accogliente",
+      "defaultAnim": "bounce"
+    },
+    {
+      "id": "thinking",
+      "label": "Pensieroso",
+      "defaultAnim": "tilt"
+    },
+    {
+      "id": "suspicious",
+      "label": "Sospettoso",
+      "defaultAnim": "tilt"
+    },
+    {
+      "id": "shocked",
+      "label": "Scioccato",
+      "defaultAnim": "zoom"
+    },
+    {
+      "id": "laughing",
+      "label": "Risata",
+      "defaultAnim": "bounce"
+    },
+    {
+      "id": "angry",
+      "label": "Arrabbiato",
+      "defaultAnim": "shake"
+    },
+    {
+      "id": "confident",
+      "label": "Sicuro",
+      "defaultAnim": "entrance"
+    },
+    {
+      "id": "panicking",
+      "label": "Panico",
+      "defaultAnim": "panic"
+    },
+    {
+      "id": "celebrating",
+      "label": "Esulta",
+      "defaultAnim": "bounce"
+    },
+    {
+      "id": "disappointed",
+      "label": "Deluso",
+      "defaultAnim": "tilt"
+    },
+    {
+      "id": "mischievous",
+      "label": "Malizioso",
+      "defaultAnim": "tilt"
+    },
+    {
+      "id": "exhausted",
+      "label": "Esaurito",
+      "defaultAnim": "tilt"
+    },
+    {
+      "id": "questioning",
+      "label": "Dubbioso",
+      "defaultAnim": "tilt"
+    },
+    {
+      "id": "facepalm",
+      "label": "Facepalm",
+      "defaultAnim": "shake"
+    }
+  ],
+  "characters": {
+    "musta": {
+      "id": "musta",
+      "name": "Musta",
+      "role": "Primario della Bizza & Rucolaggine · Milano-Cairo",
+      "catchphrase": "Wallahi habibi, questo finisce in broblema grosso!",
+      "accent": "#00F076",
+      "secondary": "#7A1F33",
+      "badgeText": "M",
+      "useImages": false,
+      "images": {
+        "neutral": "characters/musta/neutral.webp",
+        "welcoming": "characters/musta/welcoming.webp",
+        "thinking": "characters/musta/thinking.webp",
+        "suspicious": "characters/musta/suspicious.webp",
+        "shocked": "characters/musta/shocked.webp",
+        "laughing": "characters/musta/laughing.webp",
+        "angry": "characters/musta/angry.webp",
+        "confident": "characters/musta/confident.webp",
+        "panicking": "characters/musta/panicking.webp",
+        "celebrating": "characters/musta/celebrating.webp",
+        "disappointed": "characters/musta/disappointed.webp",
+        "mischievous": "characters/musta/mischievous.webp",
+        "exhausted": "characters/musta/exhausted.webp",
+        "questioning": "characters/musta/questioning.webp",
+        "facepalm": "characters/musta/facepalm.webp"
+      },
+      "avatarStyle": "musta"
+    },
+    "sciura": {
+      "id": "sciura",
+      "name": "La Sciura",
+      "role": "Giudice Supremo · Tribunale de Brera",
+      "catchphrase": "UÈ BALOSS, TE SE MAT NEL DNA!",
+      "accent": "#FFC845",
+      "secondary": "#7A1F33",
+      "badgeText": "LS",
+      "useImages": false,
+      "images": {
+        "neutral": "characters/sciura/neutral.webp",
+        "welcoming": "characters/sciura/welcoming.webp",
+        "thinking": "characters/sciura/thinking.webp",
+        "suspicious": "characters/sciura/suspicious.webp",
+        "shocked": "characters/sciura/shocked.webp",
+        "laughing": "characters/sciura/laughing.webp",
+        "angry": "characters/sciura/angry.webp",
+        "confident": "characters/sciura/confident.webp",
+        "panicking": "characters/sciura/panicking.webp",
+        "celebrating": "characters/sciura/celebrating.webp",
+        "disappointed": "characters/sciura/disappointed.webp",
+        "mischievous": "characters/sciura/mischievous.webp",
+        "exhausted": "characters/sciura/exhausted.webp",
+        "questioning": "characters/sciura/questioning.webp",
+        "facepalm": "characters/sciura/facepalm.webp"
+      },
+      "avatarStyle": "sciura"
+    }
+  },
+  "sampleDialogues": {
+    "duel": [
+      {
+        "character": "musta",
+        "expression": "mischievous",
+        "animation": "tilt",
+        "sfx": "pop",
+        "text": "Uè Sciura, guarda questi due faccia da angelo... wallahi io giura su bizza margherita che hanno almeno tre chat archiviate!"
+      },
+      {
+        "character": "sciura",
+        "expression": "suspicious",
+        "animation": "zoom",
+        "sfx": "gasp",
+        "text": "Archiviaa? Musta, dàmm a trà: chì semm olter el codex penal del condomini! Ghe voeur i manett!"
+      },
+      {
+        "character": "musta",
+        "expression": "laughing",
+        "animation": "bounce",
+        "sfx": "chime",
+        "text": "Yalla ya bro, prepara dito! Adesso facciamo uscire tutti scheletri di armadio, zero pietà!"
+      },
+      {
+        "character": "sciura",
+        "expression": "angry",
+        "animation": "shake",
+        "sfx": "stamp",
+        "text": "E guai a chì conta ball! TE SE MAT NEL DNA, pirla!"
+      }
+    ]
+  }
+}

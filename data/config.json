@@ -1,0 +1,139 @@
+{
+  "project": "GARGHIROVERSE",
+  "version": "2.0-FINAL",
+  "title": "ISTITUTO MILANESE DI GARGHIRAGGINE",
+  "slogan": "TE SE UN GARGHIR",
+  "subtitle": "Sfide bastarde 18+ tra amici: corna, tradimenti, figure di merda e zero pietà.",
+  "theme": {
+    "bg": "#121417",
+    "surface": "#1B1F24",
+    "surfaceAlt": "#252A31",
+    "ink": "#F4F1EA",
+    "green": "#00F076",
+    "gold": "#FFC845",
+    "red": "#FF3B47",
+    "border": "#050607"
+  },
+  "audio": {
+    "enabledByDefault": true,
+    "masterVolume": 0.35
+  },
+  "gameplay": {
+    "defaultRounds": 5,
+    "roundOptions": [
+      3,
+      5,
+      7
+    ],
+    "defenseSeconds": 15,
+    "turboSeconds": 10,
+    "modifierChance": 0.45
+  },
+  "sabotageStamps": [
+    {
+      "label": "BUGIARDO!",
+      "style": "red"
+    },
+    {
+      "label": "INFAME!",
+      "style": "gold"
+    },
+    {
+      "label": "CORNA ALERT!",
+      "style": "red"
+    },
+    {
+      "label": "WALLAHI FALSO!",
+      "style": "green"
+    },
+    {
+      "label": "TE SE MAT!",
+      "style": "gold"
+    }
+  ],
+  "nfcRoutes": [
+    {
+      "id": "frame",
+      "label": "Quadro A4",
+      "query": "",
+      "description": "Arena principale + perla milanese"
+    },
+    {
+      "id": "infame",
+      "label": "Coaster 1 · Infame",
+      "query": "?mode=infame",
+      "description": "Lobby 1v1 su Quanto sei Infame?"
+    },
+    {
+      "id": "garghir",
+      "label": "Coaster 2 · Garghir",
+      "query": "?mode=garghir",
+      "description": "Lobby 1v1 su Chi è più Garghir?"
+    },
+    {
+      "id": "escape",
+      "label": "Coaster · Fuga Sciura",
+      "query": "?mode=escape",
+      "description": "Arcade Fuga dalla Sciura con faccia caricata + punizioni!"
+    },
+    {
+      "id": "corna",
+      "label": "Coaster 3 · Corna",
+      "query": "?deck=corna",
+      "description": "Mazzo Corna & Red Flag"
+    },
+    {
+      "id": "senza_filtri",
+      "label": "Coaster 4 · 18+",
+      "query": "?deck=senza_filtri",
+      "description": "Mazzo Senza Filtri 18+"
+    },
+    {
+      "id": "online",
+      "label": "Stanza Live",
+      "query": "?mode=online",
+      "description": "Sfida Online 4 lettere"
+    },
+    {
+      "id": "archive",
+      "label": "Archivio",
+      "query": "?mode=archive",
+      "description": "Archivio della Vergogna"
+    },
+    {
+      "id": "emergency",
+      "label": "Sticker · Emergenza",
+      "query": "?mode=emergency",
+      "description": "Allerta scientifica con sirena"
+    },
+    {
+      "id": "studio",
+      "label": "Creator Studio (PIN)",
+      "query": "?studio=1",
+      "description": "Pannello segreto per Secret Drops"
+    }
+  ],
+  "upcomingMilestones": {},
+  "defaultTheme": "pop",
+  "defaultStudioPin": "1234",
+  "themes": [
+    {
+      "id": "pop",
+      "label": "Pop Caos",
+      "emoji": "🎪",
+      "desc": "Fumetto esplosivo giallo, corallo & blu"
+    },
+    {
+      "id": "bar",
+      "label": "Notte al Bar",
+      "emoji": "🪩",
+      "desc": "Party viola elettrico, magenta & oro"
+    },
+    {
+      "id": "pizzeria",
+      "label": "Pizzeria Musta",
+      "emoji": "🍕",
+      "desc": "Trattoria pop crema, pomodoro & basilico"
+    }
+  ]
+}

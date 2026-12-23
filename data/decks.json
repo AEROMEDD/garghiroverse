@@ -1,0 +1,59 @@
+{
+  "spiceLevels": [
+    {
+      "level": 1,
+      "id": "soft",
+      "label": "Soft",
+      "emoji": "😇",
+      "desc": "Cazzeggio leggero da aperitivo"
+    },
+    {
+      "level": 2,
+      "id": "infame",
+      "label": "Amici Infami",
+      "emoji": "🌶️",
+      "desc": "Tradimenti, soldi e figure di merda"
+    },
+    {
+      "level": 3,
+      "id": "uncensored",
+      "label": "Senza Filtri 18+",
+      "emoji": "🔥",
+      "desc": "Zero pietà, bar alle 2 di notte"
+    }
+  ],
+  "decks": [
+    {
+      "id": "amici",
+      "label": "Amici Infami",
+      "emoji": "🗡️",
+      "color": "#00F076",
+      "defaultActive": true,
+      "description": "Soldi prestati, bidoni, screenshot traditori e conti divisi male."
+    },
+    {
+      "id": "corna",
+      "label": "Corna & Red Flag",
+      "emoji": "🚩",
+      "color": "#FF3B47",
+      "defaultActive": true,
+      "description": "Ex, messaggi alle 3 di notte, scappatelle e drammi sentimentali."
+    },
+    {
+      "id": "senza_filtri",
+      "label": "Senza Filtri 18+",
+      "emoji": "🤬",
+      "color": "#FFC845",
+      "defaultActive": true,
+      "description": "Humor sboccato, bassezze morali e confessioni da galera sociale."
+    },
+    {
+      "id": "privato",
+      "label": "Il Nostro Mazzo",
+      "emoji": "🔒",
+      "color": "#B388FF",
+      "defaultActive": true,
+      "description": "Le vostre domande custom aggiunte al volo o modificate nel JSON."
+    }
+  ]
+}

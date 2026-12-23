@@ -1,0 +1,818 @@
+[
+  {
+    "id": "inf_01",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "Per quanti euro venderesti gli screenshot della nostra chat privata alla persona di cui sparliamo peggio?",
+    "unit": "€",
+    "min": 0,
+    "max": 2000,
+    "step": 50,
+    "defaultVal": 500,
+    "lowLabel": "0€ · Gratis per lo show",
+    "highLabel": "2000€ · Quasi fedele",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "gasp",
+        "text": "Ostia, per inscì poch?! Neanca on mutuo, propi cattiveria pura! Te se on giuda patentaa!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "stamp",
+        "text": "Wallahi prezzo giusto di mercato nero! Amicizia bella sì, ma quando arriva bonifico khalas!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "pop",
+        "text": "Sì sì, fa el sant... poeu al prim aperitiv gratis te cantet tutt come on canarin!"
+      }
+    }
+  },
+  {
+    "id": "inf_02",
+    "deck": "corna",
+    "spice": 2,
+    "prompt": "Dopo quanti giorni che un tuo amico si lascia ti senti libero di provarci con la sua ex se lei ti scrive per prima?",
+    "unit": " giorni",
+    "min": 0,
+    "max": 365,
+    "step": 5,
+    "defaultVal": 90,
+    "lowLabel": "0 giorni · Già nel DM",
+    "highLabel": "365+ · Mai nella vita",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "panicking",
+        "sfx": "siren",
+        "text": "Mish mumkin ya bro! Neanche sedia diventata fredda che tu già stai scrivendo «come stai bella»! Sei avvoltoio con 5G!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "disappointed",
+        "sfx": "stamp",
+        "text": "Te spetet giust el cambi de stagion. Madòna che class, propi on signor de Porta Venezia..."
+      },
+      "high": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "chime",
+        "text": "Bravo habibi, rispetto sacro! O forse suo ex semplicemente non ti caga nemmeno per sbaglio!"
+      }
+    }
+  },
+  {
+    "id": "inf_03",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Quanto sei disposto a mentire guardando negli occhi il partner di un amico per coprirgli una scopata clandestina?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 50,
+    "lowLabel": "0% · Spiffero tutto",
+    "highLabel": "100% · Alibi da Oscar",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "questioning",
+        "sfx": "pop",
+        "text": "Ya pasha, tu fai santo con partner ma infame con tuo amico! Alla fine ti picchiano tutti e due, wallahi!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "thinking",
+        "sfx": "sting",
+        "text": "La solita faccia da «so nagott, seri in bagn». Ponzio Pilato de zona Navigli!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "facepalm",
+        "sfx": "stamp",
+        "text": "Pront a giurà el fals anca in Duomo! Te se pericolos nel DNA, baloss!"
+      }
+    }
+  },
+  {
+    "id": "inf_04",
+    "deck": "amici",
+    "spice": 1,
+    "prompt": "A quanti minuti dal ritrovo ti senti autorizzato a bidonare con «ho un imprevisto assurdo» mentre sei in mutande sul divano?",
+    "unit": " min prima",
+    "min": 0,
+    "max": 180,
+    "step": 10,
+    "defaultVal": 30,
+    "lowLabel": "0 min · Quando sono già lì",
+    "highLabel": "180 min · Un minimo di decenza",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "buzzer",
+        "text": "Mandà el pacch quand i alter hinn già lì a cercà parchegg l'è da galera! Pirla!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "exhausted",
+        "sfx": "pop",
+        "text": "Classica febbre finta alle otto di sera che guarisce miracolosamente quando inizia partita!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "welcoming",
+        "sfx": "chime",
+        "text": "Addirittura avvisare prima! Wallahi oggi ti regalo bizza con rucola doppia gratis!"
+      }
+    }
+  },
+  {
+    "id": "inf_05",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Per quanti euro faresti leggere al tuo partner o ai tuoi genitori gli ultimi 50 messaggi della tua chat più compromettente?",
+    "unit": "€",
+    "min": 0,
+    "max": 5000,
+    "step": 100,
+    "defaultVal": 1500,
+    "lowLabel": "0€ · Zero dignità",
+    "highLabel": "5000€ · Meglio il carcere",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "win",
+        "text": "Wallahi o sei pulito come bambino, o hai già cancellato tutto dieci minuti fa!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "sting",
+        "text": "Aha! Quindi el prezziario per sputtanass ghe l'è! T'el disi mì, tucc i segret hann on prezz."
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "gasp",
+        "text": "Cinqmila euro?! Madòna, còssa gh'è dent in quella chat, el traffico de armi o i corna del secol?!"
+      }
+    }
+  },
+  {
+    "id": "inf_06",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "In percentuale, che probabilità c'è che con due cocktail in corpo finisci a limonarci o portarti a letto qualcuno che avevi giurato di odiare?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 45,
+    "lowLabel": "0% · Coerenza d'acciaio",
+    "highLabel": "100% · Già sto togliendo la giacca",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "suspicious",
+        "sfx": "pop",
+        "text": "Zero percento? Ya habibi non dire bugia a Musta, io ti ho visto dopo due Negroni!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "Basta ona luce bassa e on Gin Tonic sbaglià e la coerenza la va a fass benedì!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "panicking",
+        "sfx": "siren",
+        "text": "Yalla chiamate bolizia morale! Questo soggetto è pericolo pubblico dopo mezzanotte!"
+      }
+    }
+  },
+  {
+    "id": "inf_07",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "Quanti euro puoi «dimenticarti» di ridare a un amico prima di considerarti ufficialmente un pezzente di merda?",
+    "unit": "€",
+    "min": 0,
+    "max": 200,
+    "step": 5,
+    "defaultVal": 20,
+    "lowLabel": "0€ · Satispay lampo",
+    "highLabel": "200€ · Svizzera personale",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "confident",
+        "sfx": "chime",
+        "text": "Bravo ya bro, conti chiari amicizia lunga! Quasi quasi ti faccio fare cassa in mia bizzeria."
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "disappointed",
+        "sfx": "stamp",
+        "text": "El solito «poeu te ofri de bev mì» che el val tant come i sold del Monopoli. Barbon!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "buzzer",
+        "text": "Te te fee pagà i vacanz dai amis?! Te se on lader in giacca e cravatta, baloss!"
+      }
+    }
+  },
+  {
+    "id": "inf_08",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Trovi il telefono sbloccato del tuo/a partner sul tavolo mentre è in bagno: dopo quanti secondi apri WhatsApp o le foto nascoste?",
+    "unit": " sec",
+    "min": 0,
+    "max": 120,
+    "step": 5,
+    "defaultVal": 60,
+    "lowLabel": "0 sec · Già in archivio",
+    "highLabel": "120 sec · Non lo tocco",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "shocked",
+        "sfx": "siren",
+        "text": "Wallahi ancora non ha chiuso porta di bagno che tu già sei dentro cartella nascosta! Servizi segreti di Cairo ti assumono subito!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "La lotta eterna tra dignità e curiosità... e alla fin el dit el scivola semper su WhatsApp!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "questioning",
+        "sfx": "pop",
+        "text": "O sei santo vero ya habibi, o hai troppa paura di scoprire qualcosa che ti rovina cena!"
+      }
+    }
+  },
+  {
+    "id": "inf_09",
+    "deck": "amici",
+    "spice": 1,
+    "prompt": "Conto alla romana ma tu hai preso solo acqua e una pizza margherita: a quanti euro di inculata inizi a fare casino al tavolo?",
+    "unit": "€",
+    "min": 0,
+    "max": 60,
+    "step": 5,
+    "defaultVal": 15,
+    "lowLabel": "0€ · Tiro fuori la calcolatrice",
+    "highLabel": "60€ · Pago pure il vino altrui",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "exhausted",
+        "sfx": "buzzer",
+        "text": "Eccol lì el ragionier del copert! Porta anca el righell la prossima volta, scèmo!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "thinking",
+        "sfx": "pop",
+        "text": "Giusto ya bro! Io non lavoro tutto giorno per pagare bottiglia di vino a scroccone di tavolo!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "win",
+        "text": "Ya pasha, vero signore! Domani vieni a mangiare con me che ordino aragosta!"
+      }
+    }
+  },
+  {
+    "id": "inf_10",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Quanto perdoni in percentuale un tradimento fisico se il partner è straricco, pazzesco a letto e si scusa piangendo in ginocchio?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 20,
+    "lowLabel": "0% · Valigie dal balcone",
+    "highLabel": "100% · Cornuto ma in Porsche",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "confident",
+        "sfx": "stamp",
+        "text": "Brav! L'orgogli el se vend minga, gnanca per on weekend a Cortina. Giù el cappell!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "Ahaaa! Allora con borsa firmata e vacanza a Sharm el Sheikh qualche corno passa in dogana, eh?!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "facepalm",
+        "sfx": "buzzer",
+        "text": "Wallahi ti vendi dignità con fattura e garanzia due anni! Te se un garghir de lusso ya bro!"
+      }
+    }
+  },
+  {
+    "id": "inf_11",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Quanto spesso in percentuale hai finto un orgasmo, entusiasmo o piacere pur di far finire la cosa e andare a dormire?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 25,
+    "lowLabel": "0% · Mai finto nulla",
+    "highLabel": "100% · Premio Oscar a letto",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "pop",
+        "text": "Mai finto? O te se fortunaa de brutto, o te se chì a contà ona balla spazial!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "pop",
+        "text": "Ogni tanto uno è stanco ya habibi, vuole solo dormire e finire turno veloce!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "stamp",
+        "text": "Madòna, la Scala de Milan la te fa on baff! Sei praticamente on attor professionista!"
+      }
+    }
+  },
+  {
+    "id": "inf_12",
+    "deck": "amici",
+    "spice": 3,
+    "prompt": "Per quanti euro smetteresti di parlare per un anno intero con l'altra persona che sta giocando con te adesso?",
+    "unit": "€",
+    "min": 0,
+    "max": 10000,
+    "step": 250,
+    "defaultVal": 2500,
+    "lowLabel": "0€ · Era pure un favore",
+    "highLabel": "10.000€ · Quasi inestimabile",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "siren",
+        "text": "Ferma tutt, stacchee la corrent! Questa la fa saltà l'amicizia prima del dessert!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "stamp",
+        "text": "Wallahi per due soldi gli dici «ci vediamo anno prossimo habibi, buona fortuna»! Che infame!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "welcoming",
+        "sfx": "win",
+        "text": "Ooh che amore bello! Quasi mi scende lacrima dentro salsa di pomodoro!"
+      }
+    }
+  },
+  {
+    "id": "inf_13",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Un/una ex tossico ma fisicamente illegale ti scrive «sei sveglio? vieni da me» alle 2:30 di notte: che percentuale c'è che ci vai?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 50,
+    "lowLabel": "0% · Bloccato all'istante",
+    "highLabel": "100% · Già sto chiamando Uber",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "confident",
+        "sfx": "chime",
+        "text": "Fredd come on giazzin a genar! Quella porta l'è murada, brav!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "pop",
+        "text": "Dipende da quanto sei disperato quella sera ya bro, io ti conosco bene!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "buzzer",
+        "text": "Alle do e mezza te ciamen minga per parlà de filosofia! Te se propi on garghir sensa speransa!"
+      }
+    }
+  },
+  {
+    "id": "inf_14",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Che voto da 0 a 10 dai alla tua capacità di sparare cazzate guardando negli occhi qualcuno senza neanche arrossire?",
+    "unit": "/10",
+    "min": 0,
+    "max": 10,
+    "step": 1,
+    "defaultVal": 7,
+    "lowLabel": "0 · Mi sgamo da solo",
+    "highLabel": "10 · Psicopatico elegante",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "pop",
+        "text": "Subito diventi rosso come pomodoro San Marzano! Non fare mai reato che ti arrestano in 2 minuti!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "thinking",
+        "sfx": "pop",
+        "text": "On bugiard de fascia media: su i robb piccol te la cavet, su i corna te crollet."
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "stamp",
+        "text": "Vot altissim! Adess me ven el dubbi che te se dree a fà finta anca in 'sta partida!"
+      }
+    }
+  },
+  {
+    "id": "inf_15",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "In percentuale, quanto ti è capitato di fare sesso o limonare con qualcuno e pentirtene GIÀ MENTRE stava succedendo?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 30,
+    "lowLabel": "0% · Solo scelte top",
+    "highLabel": "100% · Guardavo il soffitto pregando",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "suspicious",
+        "sfx": "gasp",
+        "text": "Zero percento? Wallahi non ci crede neanche mia nonna al Cairo!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "pop",
+        "text": "Capita a tutti soldati coraggiosi ya bro: a volte entri in battaglia e capisci tardi che era trappola!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "facepalm",
+        "sfx": "buzzer",
+        "text": "Madòna che strazz! Guarda el soffitt e pensa a la lista della spesa, pover crist!"
+      }
+    }
+  },
+  {
+    "id": "inf_16",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Quanti euro pagheresti subito in contanti per cancellare per sempre dalla memoria di tutti la tua peggior figura di merda da ubriaco/a?",
+    "unit": "€",
+    "min": 0,
+    "max": 3000,
+    "step": 100,
+    "defaultVal": 500,
+    "lowLabel": "0€ · Ci rido sopra",
+    "highLabel": "3000€ · Bruciate i testimoni",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "win",
+        "text": "Faccia di cemento armato ya habibi! Una figuraccia raccontata bene diventa leggenda!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "Te poeudet pagà fin che te voeuret, ma in del grupp quaidun el gh'ha ancamò el video!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "panicking",
+        "sfx": "siren",
+        "text": "Trimila euro?! Ostia, còssa t'hee combinaa, t'hee vomitaa in la borsa della suocera?!"
+      }
+    }
+  },
+  {
+    "id": "inf_17",
+    "deck": "corna",
+    "spice": 2,
+    "prompt": "Con quante persone diverse ti senti a posto con la coscienza a chattare o uscire contemporaneamente prima di essere «ufficialmente impegnato»?",
+    "unit": " pers.",
+    "min": 1,
+    "max": 10,
+    "step": 1,
+    "defaultVal": 3,
+    "lowLabel": "1 · Monogamo subito",
+    "highLabel": "10 · Call center dell'amore",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "welcoming",
+        "sfx": "chime",
+        "text": "Romantico serio! Uno per volta, bravo habibi, meno confusione di nomi!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "thinking",
+        "sfx": "pop",
+        "text": "Giust on par de riserve in panchina, come in del campionaa de calcio."
+      },
+      "high": {
+        "character": "musta",
+        "expression": "shocked",
+        "sfx": "stamp",
+        "text": "Dieci persone?! Ya bro ti serve foglio Excel per non sbagliare nome durante cena!"
+      }
+    }
+  },
+  {
+    "id": "inf_18",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Quanto saresti disposto a sputtanare un ex davanti ai suoi nuovi amici o al nuovo partner se scoprissi che ti ha parlato male alle spalle?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 65,
+    "lowLabel": "0% · Signorilità assoluta",
+    "highLabel": "100% · PowerPoint con prove",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "welcoming",
+        "sfx": "chime",
+        "text": "Che class de altri temp! Peccaa che la vendetta la sia molto pussè divertent."
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "Due colpi precisi con sorriso bello — elegante e velenoso come cobra di Nilo!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "stamp",
+        "text": "Wallahi hai già cartella divisa per anno e mese! Vendetta servita bollente come bizza appena uscita di forno!"
+      }
+    }
+  },
+  {
+    "id": "inf_19",
+    "deck": "amici",
+    "spice": 1,
+    "prompt": "In percentuale, quanto godi in segreto quando uno che ti sta sul cazzo fa una figura di merda colossale davanti a tutti?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 80,
+    "lowLabel": "0% · Anima pura",
+    "highLabel": "100% · Stappo lo spumante",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "pop",
+        "text": "Sì va beh, e doman te crescen anca i al de angel sul tram 14!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "pop",
+        "text": "Quella piccola giustizia divina che ti sistema umore per tutta settimana!"
+      },
+      "high": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "win",
+        "text": "Finalmente uno onesto ya bro! Doppio espresso per festeggiare karma istantaneo!"
+      }
+    }
+  },
+  {
+    "id": "inf_20",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Secondo il tuo cinismo reale, quanto conta in percentuale «saper non farsi sgamare» rispetto all'essere davvero fedeli?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 30,
+    "lowLabel": "0% · Conta solo la lealtà",
+    "highLabel": "100% · Tutto marketing",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "welcoming",
+        "sfx": "chime",
+        "text": "Bravo habibi, cuore pulito! Non guardare statistiche di Milano che poi piangi."
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "exhausted",
+        "sfx": "sting",
+        "text": "T'hee già capii come gira el mond, eh? Cinism moderat ma solid."
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "stamp",
+        "text": "Machiavelli di corna! Chì bisogna mettet el braccialett elettronic, baloss!"
+      }
+    }
+  },
+  {
+    "id": "inf_21",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Quanto pagheresti per sapere TUTTO quello che gli amici dicono davvero su di te appena esci dalla stanza?",
+    "unit": "€",
+    "min": 0,
+    "max": 1000,
+    "step": 25,
+    "defaultVal": 150,
+    "lowLabel": "0€ · Non voglio saperlo",
+    "highLabel": "1000€ · Tiro fuori il cash ora",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "confident",
+        "sfx": "chime",
+        "text": "Saggezza vera ya pasha! Meno sai, meglio dormi la notte!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "Giust per cavass el sfizi e segnà i nom sul taccuino nero..."
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "laughing",
+        "sfx": "stamp",
+        "text": "Mille euro?! Fà prima a restà dree a la porta a scoltaa gratis, pirla!"
+      }
+    }
+  },
+  {
+    "id": "inf_22",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "In percentuale, quante volte hai mandato un complimento finto («che belli! 🔥») pensando dentro di te «mamma che cagata»?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 40,
+    "lowLabel": "0% · Sincero o zitto",
+    "highLabel": "100% · Ipocrisia diplomata",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "confident",
+        "sfx": "chime",
+        "text": "Bravissimo ya bro, meglio silenzio che cuoricino di plastica!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "disappointed",
+        "sfx": "pop",
+        "text": "El solito «stai benissimo!» mandaa con la faccia da funeral sul divan."
+      },
+      "high": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "stamp",
+        "text": "Wallahi da oggi quando mi dici «bella bizza Musta» io controllo se non mi stai prendendo per culo!"
+      }
+    }
+  },
+  {
+    "id": "inf_23",
+    "deck": "privato",
+    "spice": 1,
+    "prompt": "[TEMPLATE PRIVATO] Da 0 a 100%, quanto è credibile l'ultima scusa assurda uscita tra di noi ultimamente?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "defaultVal": 20,
+    "lowLabel": "0% · Cazzata totale",
+    "highLabel": "100% · Me la bevo",
+    "invertInfamia": false,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "stamp",
+        "text": "Smontata in due secondi! Cambia questa carta nel mazzo privato con vostro inside joke vero!"
+      },
+      "mid": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "pop",
+        "text": "La scricchiola ma la sta in pee. Mett chì ona vostra balla vera!"
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "facepalm",
+        "sfx": "buzzer",
+        "text": "Te la seet bevuda davver?! Propi on garghir certificaa!"
+      }
+    }
+  },
+  {
+    "id": "inf_24",
+    "deck": "privato",
+    "spice": 2,
+    "prompt": "[TEMPLATE PRIVATO] Per quanti euro rifaresti da zero la nostra serata più disastrosa e imbarazzante dell'ultimo anno?",
+    "unit": "€",
+    "min": 0,
+    "max": 1000,
+    "step": 50,
+    "defaultVal": 200,
+    "lowLabel": "0€ · Subito stasera",
+    "highLabel": "1000€ · Mai più",
+    "invertInfamia": true,
+    "reactions": {
+      "low": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "win",
+        "text": "Yalla zero rimorsi, solo leggenda! Sostituisci questo prompt con vostro disastro vero!"
+      },
+      "mid": {
+        "character": "musta",
+        "expression": "thinking",
+        "sfx": "pop",
+        "text": "Un piccolo rimborso danni morali ci sta tutto ya habibi."
+      },
+      "high": {
+        "character": "sciura",
+        "expression": "panicking",
+        "sfx": "gasp",
+        "text": "Madòna, che apocalisse dev'esser stada quella sira lì!"
+      }
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "q01",
+    "milanese": "Uè baloss, te se on garghir patentaa!",
+    "translation": "Ehi disgraziato, sei un pollo certificato col timbro.",
+    "character": "sciura",
+    "expression": "disappointed",
+    "comment": "Ma dàmm a trà, varda che faccia de pirla che te g'het! Ghe voeur minga el test del DNA per capìll."
+  },
+  {
+    "id": "q02",
+    "milanese": "Te se mat nel DNA, ostia!",
+    "translation": "Sei fuori di testa nel codice genetico!",
+    "character": "sciura",
+    "expression": "angry",
+    "comment": "T'el disi mì: i dotor hann vist la tua chat de WhatsApp e hinn scappaa via tutt insema!"
+  },
+  {
+    "id": "q03",
+    "milanese": "A fà el furbo se resta in mutand.",
+    "translation": "A fare il furbetto finisci smascherato davanti a tutti.",
+    "character": "musta",
+    "expression": "mischievous",
+    "comment": "Wallahi vero ya bro! Quando tu fare furbo su conto di bizza o su chat di ex, alla fine tu restare senza mutanda!"
+  },
+  {
+    "id": "q04",
+    "milanese": "Ghe n'è minga de cùu che tegna.",
+    "translation": "Non c'è fortuna o scusa che ti salvi stavolta.",
+    "character": "musta",
+    "expression": "laughing",
+    "comment": "Khalas ya habibi! Quando tu iniziare con «no giuro non è mio colpa», io già sapere che tu hai fatto broblema gigante!"
+  },
+  {
+    "id": "q05",
+    "milanese": "Te g'het ona faccia come el dedree!",
+    "translation": "Hai una faccia tosta leggendaria, impermeabile alla vergogna.",
+    "character": "sciura",
+    "expression": "shocked",
+    "comment": "Madòna santa! Te ciapen con i man in del sacch e te g'het anca el coragg de dì che l'è colpa mia!"
+  },
+  {
+    "id": "q06",
+    "milanese": "Memoria d'on pess ross, debit d'on bar.",
+    "translation": "Memoria corta per i favori, eterna per le figure altrui.",
+    "character": "musta",
+    "expression": "facepalm",
+    "comment": "Mish mumkin ya pasha! Dieci euro che io prestato a te sparire in Sahara, ma mia figuraccia di tre anni fa tu ricordare con data e ora!"
+  },
+  {
+    "id": "q07",
+    "milanese": "El coeur el dis de sì, el cervell l'è andaa in ferie.",
+    "translation": "L'impulso ti frega, il cervello ha staccato la spina.",
+    "character": "sciura",
+    "expression": "exhausted",
+    "comment": "Figa, ogni sabet sira l'è semper l'istessa storia: du spritz e te scrivet a quell'ex baloss."
+  },
+  {
+    "id": "q08",
+    "milanese": "Te se el sindech di baloss de tutta Milan.",
+    "translation": "Sei ufficialmente il sindaco dei disgraziati di tutta Milano.",
+    "character": "musta",
+    "expression": "celebrating",
+    "comment": "Yalla habibi, metti questo su muro dentro quadro nero! Wallahi meglio di diploma di università!"
+  }
+]

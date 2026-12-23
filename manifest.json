@@ -1,0 +1,17 @@
+{
+  "name": "GARGHIROVERSE 2.0 · TE SE UN GARGHIR",
+  "short_name": "Garghiroverse",
+  "description": "Sfide bastarde 18+ tra amici, Fuga dalla Sciura, Musta & La Sciura live da Milano!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF3D1",
+  "theme_color": "#2836FF",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

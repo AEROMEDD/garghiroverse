@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ciabatta",
+    "title": "SCULACCIATA CON LA CIABATTA!",
+    "badge": "SMACK! POW!",
+    "sfx": "stamp",
+    "character": "sciura",
+    "expression": "angry",
+    "line": "Uè baloss, te l'hoo ciappaa! Des ciabattaa sul dedree così te imparet a scappà dalla Sciura! TE SE MAT NEL DNA!"
+  },
+  {
+    "id": "rucola",
+    "title": "DOCCIA DI RUCOLA & MOZZARELLA!",
+    "badge": "SPLASH VERDE!",
+    "sfx": "gasp",
+    "character": "musta",
+    "expression": "laughing",
+    "line": "Wallahi habibi, preso! Adesso io ti trasformo in bizza gigante con doppia rucola in testa, yalla!"
+  },
+  {
+    "id": "conto",
+    "title": "CONDANNATO AL CONTO DA 300€!",
+    "badge": "PAGA TUTT!",
+    "sfx": "buzzer",
+    "character": "sciura",
+    "expression": "suspicious",
+    "line": "Te volevet scappà in bagn, eh barbon?! Adess te paghet anca el vin, l'amaro e la mancia!"
+  },
+  {
+    "id": "forno",
+    "title": "CHIUSO NEL FORNO A LEGNA DI MUSTA!",
+    "badge": "250°C HABIBI!",
+    "sfx": "siren",
+    "character": "musta",
+    "expression": "mischievous",
+    "line": "Khalas ya bro! Dieci minuti dentro forno con crosta croccante così impari a non schivare mia bizza!"
+  },
+  {
+    "id": "torta",
+    "title": "TORTA IN FACCIA IN PIAZZA DUOMO!",
+    "badge": "SPLAT!!",
+    "sfx": "stamp",
+    "character": "sciura",
+    "expression": "celebrating",
+    "line": "Madòna che figurascia davanti a tucc i turist! Fà on bell sorris per el grupp WhatsApp, pirla!"
+  }
+]

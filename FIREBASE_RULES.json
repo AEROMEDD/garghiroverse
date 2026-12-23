@@ -1,0 +1,32 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$roomCode": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$roomCode.length == 4"
+      }
+    },
+    "escape_rooms": {
+      "$roomCode": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$roomCode.length == 4"
+      }
+    },
+    "garghir_archive_v2": {
+      ".read": true,
+      ".write": true
+    },
+    "garghir_ledger_v2": {
+      ".read": true,
+      ".write": true
+    },
+    "studio": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}

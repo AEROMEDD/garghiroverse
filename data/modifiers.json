@@ -1,0 +1,54 @@
+[
+  {
+    "id": "doppia",
+    "title": "DOPPIA INFAMITÀ",
+    "badge": "×2 PUNTI",
+    "emoji": "💣",
+    "color": "#FF3B47",
+    "rule": "Stavolta val doppi! Se te ciappet te volet su, se te sbagliet te ciappet doppia figura de merda.",
+    "character": "sciura",
+    "expression": "angry",
+    "sfx": "sting",
+    "pointMultiplier": 2
+  },
+  {
+    "id": "specchio",
+    "title": "MODALITÀ SPECCHIO",
+    "badge": "INVERSIONE",
+    "emoji": "🪞",
+    "color": "#00F076",
+    "rule": "Yalla habibi, cambio cervello! In Quanto sei Infame rispondi come se tu essere L'ALTRO, e scommetti su cosa direbbe davvero!",
+    "appliesTo": [
+      "infame"
+    ],
+    "character": "musta",
+    "expression": "mischievous",
+    "sfx": "gasp",
+    "pointMultiplier": 1
+  },
+  {
+    "id": "giuramento",
+    "title": "SOTTO GIURAMENTO",
+    "badge": "ZERO PARI",
+    "emoji": "⚖️",
+    "color": "#FFC845",
+    "rule": "Basta fà i vigliacch! Se finiss tropp in pari o ve acusè a vicenda, ve becchee tutt e du el timbro de vergogna!",
+    "character": "sciura",
+    "expression": "suspicious",
+    "sfx": "stamp",
+    "pointMultiplier": 1
+  },
+  {
+    "id": "turbo",
+    "title": "TURBO ANSIA",
+    "badge": "10 SECONDI",
+    "emoji": "⏱️",
+    "color": "#FF3B47",
+    "rule": "Yalla yalla veloce! Solo 10 secondi prima di buzzer! Non c'è tempo per inventare bugia elegante!",
+    "character": "musta",
+    "expression": "panicking",
+    "sfx": "siren",
+    "pointMultiplier": 1,
+    "timerSeconds": 10
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "gar_01",
+    "deck": "amici",
+    "spice": 1,
+    "prompt": "Chi dei due sparirebbe misteriosamente in bagno nel secondo esatto in cui arriva un conto da 300€?",
+    "defenses": [
+      "Mi è arrivata una chiamata urgentissima dal notaio sul telefono in modalità aereo.",
+      "Stavo andando a prendere il POS di scorta in bagno, lo giuro su Musta!",
+      "Ero convinto avessimo già pagato l'aperitivo del 2023!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "stamp",
+        "text": "Sentenza unanime: {target} paga subet anca el cafè corrett e la mancia, barbon!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "sting",
+        "text": "Wallahi vi puntate dito come processo in piazza! Yalla, difesa di ufficio subito!"
+      }
+    }
+  },
+  {
+    "id": "gar_02",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Chi dei due finirebbe a scrivere «ehi, sei sveglio/a?» all'ex alle 3 di notte dopo mezzo Negroni di troppo?",
+    "defenses": [
+      "Era solo un test tecnico per verificare se mi aveva bloccato o no!",
+      "Mi si è appoggiato il gomito sulla tastiera mentre cercavo l'orario della metro.",
+      "Volevo solo sapere se aveva ancora la mia felpa brutta del 2022."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "facepalm",
+        "sfx": "siren",
+        "text": "Khalas! Sequestrate telefono a {target} appena scatta mezzanotte, wallahi non si controlla!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "gasp",
+        "text": "Nissun ammett i debolezz de nott? Tucc sant! Andèmm a sentì la scusa!"
+      }
+    }
+  },
+  {
+    "id": "gar_03",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "Chi dei due farebbe lo screenshot di uno sputtanamento privato mandandolo PER SBAGLIO direttamente alla persona interessata?",
+    "defenses": [
+      "Stavo abbassando il volume e mi è partito l'invio col pollice sudato.",
+      "È una strategia di trasparenza radicale: io le cose le dico in faccia!",
+      "Avevo la pellicola del telefono cinese che clicca da sola."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "buzzer",
+        "text": "Disaster annunciaa! A {target} ghe se pò minga dì gnanca l'ora senza ris'cià el tg!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "pop",
+        "text": "Siete due mine vaganti con WhatsApp! Avete 15 secondi per salvare faccia!"
+      }
+    }
+  },
+  {
+    "id": "gar_04",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due si sveglierebbe alle 7 del mattino in una casa sconosciuta cercando le mutande al buio per scappare senza salutare?",
+    "defenses": [
+      "Io avevo un turno di lavoro importantissimo la mattina, mica stavo scappando!",
+      "Non volevo svegliare nessuno per pura educazione e galateo milanese.",
+      "Le mutande le avevo già in tasca per sicurezza fin dall'aperitivo."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "siren",
+        "text": "Wallahi {target} fa fuga ninja prima che suona sveglia! Campione di salto da finestra!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "sting",
+        "text": "Madòna che scandol! Nissun ammett la fuga de mattina? Foeura i giustificazion!"
+      }
+    }
+  },
+  {
+    "id": "gar_05",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Chi dei due riuscirebbe a farsi beccare con un'amante o una doppia vita solo per un like cretino o una foto riflessa negli occhiali?",
+    "defenses": [
+      "Era una foto paesaggistica, giuro che quel braccio sullo sfondo è di un cameriere!",
+      "Mi è partito il doppio tap sul tram che ha frenato di colpo.",
+      "Il mio Instagram è gestito da un mio cugino di undici anni."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "disappointed",
+        "sfx": "stamp",
+        "text": "Unanime! {target} l'è minga bon de fà el furbo gnanca col manual illustraa. Te se on garghir!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "gasp",
+        "text": "Due agenti 007 comprati al mercato! Vediamo chi riesce a vendere questa bugia!"
+      }
+    }
+  },
+  {
+    "id": "gar_06",
+    "deck": "amici",
+    "spice": 1,
+    "prompt": "Chi dei due scrive «sto uscendo, 5 minuti» mentre è ancora nudo davanti alla doccia spenta?",
+    "defenses": [
+      "Cinque minuti sono un concetto relativo, mica siamo a Zurigo!",
+      "Il mio «sto uscendo» si riferisce al momento in cui esco mentalmente dal letto.",
+      "Google Maps mi segna sempre tempi ottimistici."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "exhausted",
+        "sfx": "buzzer",
+        "text": "Wallahi {target} ha orario egiziano peggio di me! Da oggi appuntamento un'ora prima!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "questioning",
+        "sfx": "pop",
+        "text": "Parola contra parola: chì el gh'ha el coragg de dì l'orari ver?"
+      }
+    }
+  },
+  {
+    "id": "gar_07",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due sparerebbe la cazzata più gigantesca pur di portarsi a letto qualcuno al primo appuntamento?",
+    "defenses": [
+      "Non era una bugia, era la versione Netflix della mia biografia!",
+      "Ho solo arrotondato un po' stipendio, altezza e proprietà immobiliari.",
+      "Se uno si annoia, migliorare la trama è un atto di generosità!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "laughing",
+        "sfx": "stamp",
+        "text": "Figa, {target} el vendaria sabbia a on beduin pur de portà a cà el risultaa!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "suspicious",
+        "sfx": "sting",
+        "text": "Due candidati a Premio Pinocchio di anno! Difesa di ufficio yalla!"
+      }
+    }
+  },
+  {
+    "id": "gar_08",
+    "deck": "corna",
+    "spice": 2,
+    "prompt": "Chi dei due tornerebbe a cascarci con la stessa red flag tossica giurando agli amici «no, stavolta è cambiato/a davvero»?",
+    "defenses": [
+      "Tutti meritano una seconda occasione… e anche la quinta se bacia bene!",
+      "Adesso ha cambiato taglio di capelli e fa terapia, si vede che è serio/a!",
+      "Era solo per chiudere definitivamente il cerchio — due weekend di fila."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "facepalm",
+        "sfx": "buzzer",
+        "text": "Mish mumkin! {target} colleziona red flag come figurine di calciatori!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "gasp",
+        "text": "Nissun ammett i ricadud sentimentai? Foeura i scus, subet!"
+      }
+    }
+  },
+  {
+    "id": "gar_09",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due manderebbe per sbaglio una foto piccante o un vocale zozzo nella chat di famiglia o nel gruppo dell'ufficio?",
+    "defenses": [
+      "Il tema scuro di WhatsApp confonde troppo le icone della zia con quelle del partner!",
+      "Era arte contemporanea, chi si scandalizza è solo provinciale!",
+      "Ho eliminato per tutti dopo 47 secondi, giuro che nessuno ha visto nulla!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "panicking",
+        "sfx": "siren",
+        "text": "Wallahi ansia pura! {target} deve cambiare nome, città e numero di telefono subito!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "gasp",
+        "text": "Madòna del Duomo, che figurascia! Difendev prima che scappa el licenziament!"
+      }
+    }
+  },
+  {
+    "id": "gar_10",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due si farebbe cacciare per primo da un locale o da un matrimonio finendo nei video meme della famiglia per vent'anni?",
+    "defenses": [
+      "L'open bar era chiaramente difettoso e serviva benzina camuffata da prosecco.",
+      "Quando parte la musica anni 90 nessuno ha il diritto di fermarmi.",
+      "Se la zia lascia la pista libera, qualcuno deve pur creare intrattenimento!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "win",
+        "text": "Senza dubbio {target}! Io porto popcorn e telefono carico per filmare tutto!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "sting",
+        "text": "Do mine vagant in abito de festa! Parlee adess o tasee per semper!"
+      }
+    }
+  },
+  {
+    "id": "gar_11",
+    "deck": "corna",
+    "spice": 2,
+    "prompt": "Chi dei due controlla di più ultimo accesso, spunte blu e «chi ha visto la storia» come un commissario paranoico della CIA?",
+    "defenses": [
+      "Mi piace solo monitorare le statistiche di engagement del mio profilo.",
+      "Controllo le visualizzazioni solo per verificare che non ci siano bot russi!",
+      "Se uno è online ma non mi risponde ho diritto a aprire un'inchiesta!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "stamp",
+        "text": "Beccaa el commissari! {target} el sa a che ora te veet a dormì da tre setiman!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "questioning",
+        "sfx": "pop",
+        "text": "E intanto tutti e due fate finta di aver tolto spunte blu «per privacy»! Bugiardi!"
+      }
+    }
+  },
+  {
+    "id": "gar_12",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "Chi dei due ruberebbe l'ultima fetta di pizza o l'ultimo dolce guardando negli occhi gli altri senza un grammo di vergogna?",
+    "defenses": [
+      "Era lì abbandonata da trenta secondi: per legge internazionale era mia!",
+      "L'ho sacrificata io per non far sprecare cibo al ristorante.",
+      "Avevo già prenotato quella fetta col pensiero durante l'antipasto."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "angry",
+        "sfx": "stamp",
+        "text": "Reato grave contro mia bizza! {target} bannato a vita da cartone!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "laughing",
+        "sfx": "pop",
+        "text": "Siete du squali affamaa! Vedèmm chì el merita la fetta."
+      }
+    }
+  },
+  {
+    "id": "gar_13",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due inventerebbe un lutto finto o una diarrea fulminante pur di saltare una cena noiosa coi parenti?",
+    "defenses": [
+      "Tecnicamente il gatto della vicina di mia zia aveva un po' di tosse...",
+      "La gastroenterite non chiede certificati e nessuno fa domande di follow-up!",
+      "È legittima difesa mentale contro chi chiede «allora ti sposi?»."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "facepalm",
+        "sfx": "buzzer",
+        "text": "Che anima negra! {target} l'ha già faa foeura tre nonn finti in on ann, ostia!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "sting",
+        "text": "Chi ha repertorio medico più creativo? Tempo corre veloce ya bro!"
+      }
+    }
+  },
+  {
+    "id": "gar_14",
+    "deck": "corna",
+    "spice": 2,
+    "prompt": "Chi dei due flirterebbe spudoratamente anche col vigile urbano pur di evitare una multa sul marciapiede?",
+    "defenses": [
+      "Non è flirtare, è promuovere il dialogo cordiale con le istituzioni!",
+      "Sorridere intensamente e fare la faccia d'angelo è un diritto costituzionale.",
+      "Quei 42 euro mi servivano per lo spritz, era sopravvivenza!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "chime",
+        "text": "Unanime! Appena {target} vede bolizia tira fuori occhi dolci di gatto di Shrek!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "suspicious",
+        "sfx": "pop",
+        "text": "Ve fee i oeucc dolz pur de salvà i punt de la patente! Difendev!"
+      }
+    }
+  },
+  {
+    "id": "gar_15",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "Chi dei due scapperebbe via dopo un casino stupido dicendo «non lo conosco, non ero con lui»?",
+    "defenses": [
+      "Sarei corso a chiamare rinforzi… da casa mia, con il telefono spento.",
+      "Io non ero presente fisicamente, era il mio gemello malvagio.",
+      "Meglio un amico libero che due amici nei guai, è pura logica!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "stamp",
+        "text": "{target} el corr pussè fort de on atleta appena el ved rivà i guai! Viglìacch!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "sting",
+        "text": "Amicizia solida come sedia di cartone bagnata! Yalla difendetevi!"
+      }
+    }
+  },
+  {
+    "id": "gar_16",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due ha più probabilità di farsi sgamare mentre parla malissimo del proprio capo... col microfono di Zoom o WhatsApp ancora acceso?",
+    "defenses": [
+      "Stavo solo testando la sensibilità del microfono con un monologo teatrale!",
+      "Non parlavo del capo, parlavo di un personaggio di una serie TV con lo stesso nome.",
+      "Ho staccato subito il Wi-Fi di casa facendo finta che fosse saltata la corrente!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "panicking",
+        "sfx": "siren",
+        "text": "Broblema gigante! {target} prepara curriculum già stasera ya habibi!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "disappointed",
+        "sfx": "gasp",
+        "text": "On clic sbaglià ve separa da la disoccupazion! Parlè!"
+      }
+    }
+  },
+  {
+    "id": "gar_17",
+    "deck": "corna",
+    "spice": 3,
+    "prompt": "Chi dei due finirebbe in mezzo a un triangolo amoroso tossico solo perché «mi spiaceva dire di no a entrambi»?",
+    "defenses": [
+      "Sono una persona empatica e non volevo ferire la sensibilità di nessuno!",
+      "Non era un triangolo, era un progetto di approfondimento relazionale.",
+      "Giuro che stavo per chiarire tutto proprio il mese prossimo!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "shocked",
+        "sfx": "stamp",
+        "text": "Telenovela assicurada! {target} el va miss sott tutela emotiva subet!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "sting",
+        "text": "Tutti santi in pubblico e casinari in privato! 15 secondi di difesa yalla!"
+      }
+    }
+  },
+  {
+    "id": "gar_18",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due finirebbe a provarci col/con la partner di un conoscente in discoteca giurando il giorno dopo «non mi ricordo niente, ero ubriaco/a»?",
+    "defenses": [
+      "Con quella musica alta pensavo fosse un mio vecchio compagno delle medie!",
+      "Io stavo solo chiedendo indicazioni per il guardaroba molto da vicino.",
+      "L'amnesia selettiva post-cocktail è una condizione medica riconosciuta!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "siren",
+        "text": "Ostia che pericol! {target} in discoteca el g'ha de andà col guinzagli!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "shocked",
+        "sfx": "sting",
+        "text": "Wallahi qui scoppia rissa in locale! Vediamo chi riesce a inventare scusa credibile!"
+      }
+    }
+  },
+  {
+    "id": "gar_19",
+    "deck": "senza_filtri",
+    "spice": 3,
+    "prompt": "Chi dei due farebbe il leone mandando a quel paese uno in traffico, per poi cacarsi sotto appena scende un armadio di due metri?",
+    "defenses": [
+      "Io stavo semplicemente difendendo il codice della strada ad alta voce!",
+      "Quando è sceso ho fatto subito finta di litigare al telefono con mio fratello.",
+      "Chiudere il finestrino sorridendo fa parte delle arti marziali!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "buzzer",
+        "text": "Leone dietro vetro chiuso! {target}, schiaccia acceleratore e scappa veloce ya bro!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "sting",
+        "text": "Testa calda da tangenzial! Foeura i giustificazion!"
+      }
+    }
+  },
+  {
+    "id": "gar_20",
+    "deck": "corna",
+    "spice": 2,
+    "prompt": "Chi dei due si farebbe fregare dalla frase classica «siamo solo amici, non hai motivo di essere geloso/a»?",
+    "defenses": [
+      "Io ho fiducia nelle persone, mica posso sospettare di ogni collega nuovo!",
+      "Gli amici veri fanno spesso weekend alle terme da soli, no?",
+      "Se mi guardano negli occhi io ci casco come un pero maturo."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "facepalm",
+        "sfx": "stamp",
+        "text": "Campion olimpic de ingenuità! {target} el vinc ufficialment el premi TE SE UN GARGHIR!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "suspicious",
+        "sfx": "gasp",
+        "text": "C'è un pollo qui dentro ma nessuno vuole corona! Scannatevi!"
+      }
+    }
+  },
+  {
+    "id": "gar_21",
+    "deck": "amici",
+    "spice": 2,
+    "prompt": "Chi dei due spiffererebbe per sbaglio la sorpresa o il segreto più geloso del gruppo davanti all'interessato?",
+    "defenses": [
+      "Pensavo lo sapessero tutti, era praticamente ovvio!",
+      "Mi è scappato solo un dettaglio minuscolo: data, luogo e nome completo.",
+      "Mi si stringe il cuore a tenere i segreti!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "panicking",
+        "sfx": "siren",
+        "text": "Codex ross! Invitee minga {target} a organizzà nagott fin al 2035!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "mischievous",
+        "sfx": "pop",
+        "text": "Siete due colabrodo! Vediamo chi si difende meglio."
+      }
+    }
+  },
+  {
+    "id": "gar_22",
+    "deck": "amici",
+    "spice": 1,
+    "prompt": "Chi dei due ordina il piatto più snob e caro del ristorante solo per fare la storia Instagram e poi dice «mah, nulla di che»?",
+    "defenses": [
+      "Stavo facendo ricerca gastronomica per il bene della compagnia!",
+      "In foto sembrava stellato, mica è colpa mia se sapeva di cartone.",
+      "Almeno la storia ha fatto ottanta visualizzazioni di qualità."
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "disappointed",
+        "sfx": "pop",
+        "text": "{target}, prossima volta ti porto panino freddo e zero filtri, khalas!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "questioning",
+        "sfx": "pop",
+        "text": "Du food-blogger de strapazz! Chì se difend mej?"
+      }
+    }
+  },
+  {
+    "id": "gar_23",
+    "deck": "privato",
+    "spice": 1,
+    "prompt": "[TEMPLATE PRIVATO] Chi dei due ha più probabilità di ripetere esattamente la nostra figuraccia peggiore prima di fine anno?",
+    "defenses": [
+      "La prima volta era pura sfortuna statistica, impossibile succeda due volte.",
+      "Adesso ho imparato la lezione... forse.",
+      "Era tutta colpa tua, io ero solo un testimone innocente!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "musta",
+        "expression": "celebrating",
+        "sfx": "win",
+        "text": "{target} colpisce ancora! Personalizza questa carta con vostro inside joke vero!"
+      },
+      "split": {
+        "character": "sciura",
+        "expression": "mischievous",
+        "sfx": "sting",
+        "text": "Se derv el process privat! Tempo de inventà ona scusa decenta!"
+      }
+    }
+  },
+  {
+    "id": "gar_24",
+    "deck": "privato",
+    "spice": 2,
+    "prompt": "[TEMPLATE PRIVATO] Chi dei due è ufficialmente il più «GARGHIR» in questa stanza senza diritto di appello?",
+    "defenses": [
+      "Io sono solo una mente creativa e incompresa!",
+      "Se fossi davvero così garghir, avrei comunque perso anche questo dibattito.",
+      "Chiedo il VAR e la ricusazione immediata della Sciura!"
+    ],
+    "reactions": {
+      "agree": {
+        "character": "sciura",
+        "expression": "angry",
+        "sfx": "stamp",
+        "text": "Passa agli atti: {target} l'è ufficialment on garghir patentaa! TE SE MAT NEL DNA!"
+      },
+      "split": {
+        "character": "musta",
+        "expression": "laughing",
+        "sfx": "siren",
+        "text": "Wallahi parità di pazzia! Corona di Garghir divisa metà per uno!"
+      }
+    }
+  }
+]
