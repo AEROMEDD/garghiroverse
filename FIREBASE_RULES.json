@@ -27,6 +27,13 @@
     "studio": {
       ".read": true,
       ".write": true
+    },
+    "bizza_rooms": {
+      "$roomCode": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$roomCode.length == 4"
+      }
     }
   }
 }

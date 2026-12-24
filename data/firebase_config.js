@@ -12,12 +12,12 @@
  * 4. Copia i valori qui sotto e cambia enabled: false --> enabled: true
  */
 window.GARGHIR_FIREBASE_CONFIG = {
-  enabled: true,
-  apiKey: "AIzaSyAlsWEkSVVuYTFL9wDJlQ8eNSQDJOe3gZs",
-  authDomain: "garghiroverse.firebaseapp.com",
-  databaseURL: "https://garghiroverse-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId: "garghiroverse",
-  storageBucket: "garghiroverse.firebasestorage.app",
-  messagingSenderId: "149372693592",
-  appId: "1:149372693592:web:c0b7444f7f483edc362e2d"
+  enabled: false,
+  apiKey: "INCOLLA_QUI_API_KEY",
+  authDomain: "INCOLLA_QUI.firebaseapp.com",
+  databaseURL: "https://INCOLLA_QUI-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "INCOLLA_QUI",
+  storageBucket: "INCOLLA_QUI.appspot.com",
+  messagingSenderId: "000000000000",
+  appId: "1:000000000000:web:000000000000"
 };

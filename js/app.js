@@ -245,6 +245,8 @@
       window.GameEngine.openLobby({ onlyDeck: normalized });
     } else if (route.mode === "escape") {
       window.EscapeGame.open("");
+    } else if (route.mode === "bizza") {
+      window.BizzaGame.open("");
     } else if (route.mode === "online") {
       window.MultiplayerEngine.openHub("");
     } else if (route.mode === "archive") {
@@ -273,6 +275,7 @@
       window.GameEngine.stopTimers();
       window.MultiplayerEngine.leaveRoom();
       if (window.EscapeGame) window.EscapeGame.leaveRace();
+      if (window.BizzaGame) window.BizzaGame.leaveRoom();
       window.GarghirAudio.play("pop");
       window.GarghirRouter.applyQueryToUrl("");
       const statusEl = document.getElementById("route-status");
@@ -374,6 +377,9 @@
         } else if (action === "open-escape") {
           window.GarghirAudio.play("pop");
           window.EscapeGame.open("");
+        } else if (action === "open-bizza") {
+          window.GarghirAudio.play("pop");
+          window.BizzaGame.open("");
         } else if (action === "open-studio") {
           window.GarghirAudio.play("pop");
           window.CreatorStudio.open();
@@ -515,6 +521,7 @@
     window.GarghirArchive.init(sharedDeps);
     window.MultiplayerEngine.init(sharedDeps);
     window.EscapeGame.init(sharedDeps);
+    window.BizzaGame.init(sharedDeps);
 
     state.quoteIndex = Math.floor(Math.random() * state.quotes.length);
     renderHeroTexts(state.config.slogan, state.config.subtitle);

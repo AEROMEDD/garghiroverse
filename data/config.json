@@ -1,6 +1,6 @@
 {
   "project": "GARGHIROVERSE",
-  "version": "2.0-FINAL",
+  "version": "2.1-BIZZA",
   "title": "ISTITUTO MILANESE DI GARGHIRAGGINE",
   "slogan": "TE SE UN GARGHIR",
   "subtitle": "Sfide bastarde 18+ tra amici: corna, tradimenti, figure di merda e zero pietà.",
@@ -75,6 +75,12 @@
       "label": "Coaster · Fuga Sciura",
       "query": "?mode=escape",
       "description": "Arcade Fuga dalla Sciura con faccia caricata + punizioni!"
+    },
+    {
+      "id": "bizza",
+      "label": "Arcade · Bizza Caos",
+      "query": "?mode=bizza",
+      "description": "Acchiappa ingredienti di Musta e schiva l'Ananas (Solo o 1v1 Live)!"
     },
     {
       "id": "corna",

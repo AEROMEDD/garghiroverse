@@ -1417,3 +1417,8 @@ body[data-theme="bar"] .studio-drop-card { background: linear-gradient(135deg, #
   -webkit-user-select: none;
   touch-action: manipulation;
 }
+
+/* ---------- Mode 4: Bizza del Caos! ---------- */
+.mode-card.accent-bizza {
+  background: linear-gradient(135deg, #b9ffd6 0%, #ffe88a 100%);
+}
