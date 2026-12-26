@@ -90,7 +90,7 @@
       "accent": "#00F076",
       "secondary": "#7A1F33",
       "badgeText": "M",
-      "useImages": false,
+      "useImages": true,
       "images": {
         "neutral": "characters/musta/neutral.webp",
         "welcoming": "characters/musta/welcoming.webp",
@@ -118,7 +118,7 @@
       "accent": "#FFC845",
       "secondary": "#7A1F33",
       "badgeText": "LS",
-      "useImages": false,
+      "useImages": true,
       "images": {
         "neutral": "characters/sciura/neutral.webp",
         "welcoming": "characters/sciura/welcoming.webp",
